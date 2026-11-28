@@ -1,0 +1,418 @@
+{
+ "DIS|long": [
+  "A",
+  "RS crossed 40W, price back over rising 40W; 6M breakout, sector Leading new"
+ ],
+ "SIRI|long": [
+  "B",
+  "Weekly uptrend, blue dots; daily stalling under 6M, sector Weakening"
+ ],
+ "VRSN|long": [
+  "B",
+  "Rising 40W, RS over MA; choppy daily pressing 6M high"
+ ],
+ "SPOT|long": [
+  "B",
+  "RS reclaimed 40W; daily into 6M 635, sector Weakening"
+ ],
+ "AMC|long": [
+  "C",
+  "Choppy daily, many 21D crosses; meme-driven gaps"
+ ],
+ "META|long": [
+  "C",
+  "Weekly range, sector Lagging; daily below 50D, choppy"
+ ],
+ "ASO|long": [
+  "B",
+  "Weekly RS turn with blue dots; vertical daily, 8% over 21D at 6M"
+ ],
+ "SN|long": [
+  "B",
+  "Strong weekly uptrend, RS blue dots; parabolic daily, extended from 21D"
+ ],
+ "TNL|long": [
+  "B",
+  "RS crossed 40W, 6M breakout on gap; daily 8% over 21D"
+ ],
+ "COLM|long": [
+  "B",
+  "Weekly reclaimed 40W, RS turn; daily 11% over 21D, extended"
+ ],
+ "COST|long": [
+  "A",
+  "RS crossed 40W, price over rising 40W; 6M breakout, sector Leading"
+ ],
+ "MCD|long": [
+  "B",
+  "RS crossed MA below 40W, early turn; daily into 3M/6M 283-287"
+ ],
+ "RIVN|short": [
+  "B",
+  "Weekly below falling 40W, RS red dots; bounce off 6M support"
+ ],
+ "CAVA|short": [
+  "C",
+  "R2 0, many 21D crosses; basing on 6M support"
+ ],
+ "LKQ|short": [
+  "B",
+  "Clean weekly downtrend, RS lows; bounce toward falling 50D not yet rolled"
+ ],
+ "UA|short": [
+  "C",
+  "Range on 6M support, R2 0.01; chop"
+ ],
+ "BLDR|short": [
+  "A",
+  "Weekly downtrend, RS below falling MA; bounce failing at 50D, MACD red"
+ ],
+ "SPHR|short": [
+  "C",
+  "RS just crossed up, sector Leading; weekly fights the short"
+ ],
+ "COTY|long": [
+  "B",
+  "Weekly reclaimed 40W, RS crossed; daily 11% over 21D at 6M"
+ ],
+ "TBBB|long": [
+  "B",
+  "Strong weekly uptrend; daily stalling under 6M, MACD rolling"
+ ],
+ "PG|long": [
+  "B",
+  "RS crossed 40W, price over 40W; daily pressing 6M 173.6, MACD fading"
+ ],
+ "KHC|long": [
+  "B",
+  "Price over 40W, RS turning; 3M breakout, choppy daily"
+ ],
+ "KDP|long": [
+  "C",
+  "Pullback with MACD negative; sector Lagging new"
+ ],
+ "STZ|long": [
+  "C",
+  "Below falling 40W; daily under 6M 149, MACD negative"
+ ],
+ "CELH|short": [
+  "B",
+  "Weekly below falling 40W; rejected at 200D/6M 36, range-bound"
+ ],
+ "COCO|short": [
+  "C",
+  "Weekly still over 40W; choppy, RS around MA"
+ ],
+ "KNTK|long": [
+  "C",
+  "Deal headline gap (Targa talks); event-driven, deal-pinned risk"
+ ],
+ "RRC|long": [
+  "C",
+  "Gap fading, MACD negative; sector Weakening"
+ ],
+ "APA|long": [
+  "B",
+  "Strong weekly uptrend; daily pullback to 50D, MACD negative"
+ ],
+ "COP|long": [
+  "B",
+  "Weekly uptrend, RS over MA; daily pullback holding 50D, MACD red"
+ ],
+ "KMI|long": [
+  "C",
+  "Choppy daily range, R2 0.05"
+ ],
+ "MPLX|long": [
+  "C",
+  "Choppy range under 6M, R2 0.12"
+ ],
+ "MRSH|long": [
+  "A",
+  "Price reclaimed rising 40W, RS crossed 40W; 6M breakout, sector Leading new"
+ ],
+ "AFG|long": [
+  "A",
+  "Weekly uptrend, RS blue dots; 6M breakout, 3% over 21D"
+ ],
+ "PLMR|long": [
+  "B",
+  "RS crossed 40W; 6M breakout on gap, 7.5% over 21D"
+ ],
+ "AIZ|long": [
+  "B",
+  "Strong weekly uptrend; daily at 6M, MACD histogram turned red"
+ ],
+ "HGTY|long": [
+  "C",
+  "Blow-off spike then fade; MACD negative"
+ ],
+ "L|long": [
+  "C",
+  "Choppy range, RS around MA"
+ ],
+ "FLG|short": [
+  "C",
+  "Collapsed onto 6M support 9.9; shorting into the level"
+ ],
+ "FIGR|short": [
+  "C",
+  "Recent IPO, 10% bounce, vol 78%; erratic"
+ ],
+ "HLNE|short": [
+  "A",
+  "Weekly downtrend, RS under falling MA; rejected at 200D, MACD flipped red"
+ ],
+ "FBK|short": [
+  "B",
+  "Price under 40W turning down, RS below MA; daily under 50D"
+ ],
+ "FAF|short": [
+  "C",
+  "Range, RS whipsaw; sector Leading new"
+ ],
+ "MIAX|short": [
+  "C",
+  "Bounce with MACD positive, sector Leading new"
+ ],
+ "KYMR|long": [
+  "C",
+  "+47% event gap on Phase 2b; binary biotech, no base"
+ ],
+ "GKOS|long": [
+  "B",
+  "Strong weekly uptrend; gap breakout over 6M, 9% over 21D"
+ ],
+ "VCEL|long": [
+  "B",
+  "RS crossed 40W; gap base above 6M, 13% over 21D"
+ ],
+ "REGN|long": [
+  "A",
+  "Price over rising 40W, RS crossed 40W; 6M breakout, sector Leading"
+ ],
+ "CDNA|long": [
+  "C",
+  "Blow-off then pullback; MACD deeply negative"
+ ],
+ "COGT|long": [
+  "C",
+  "Weekly below 40W; event bounce off 6M support"
+ ],
+ "AXSM|short": [
+  "B",
+  "Weekly broke 40W, RS red dots; bounce with MACD green, trigger pending"
+ ],
+ "MDGL|short": [
+  "B",
+  "Weekly under 40W, RS under MA; bounce into falling 21D"
+ ],
+ "IMNM|short": [
+  "B",
+  "Weekly under 40W; bounce into 21D, choppy"
+ ],
+ "ESTA|short": [
+  "C",
+  "RS crossed down but sector Leading new; choppy daily"
+ ],
+ "EXPO|long": [
+  "A",
+  "Price reclaimed 40W, RS crossed 40W; 6M breakout, 6% over 21D"
+ ],
+ "FLYW|long": [
+  "B",
+  "RS crossed 40W, blue dots; 6M breakout but 10% over 21D"
+ ],
+ "FCN|long": [
+  "B",
+  "RS crossed 40W; V-shaped gap run, at 6M high"
+ ],
+ "VLTO|long": [
+  "B",
+  "RS crossed 40W; daily at 6M, MACD histogram red, sector Weakening"
+ ],
+ "MAS|long": [
+  "B",
+  "Choppy weekly reclaim; daily at 6M high"
+ ],
+ "VC|short": [
+  "B",
+  "Weekly under falling 40W; bounce into 50D, sector Leading new"
+ ],
+ "UBER|short": [
+  "C",
+  "Weekly downtrend but sitting on 6M support 64"
+ ],
+ "ALK|short": [
+  "A",
+  "Weekly under falling 40W, RS lows; rejected at 50D, MACD red"
+ ],
+ "GGG|short": [
+  "B",
+  "Weekly broke 40W on gap; bounce with MACD green, trigger pending"
+ ],
+ "JBTM|short": [
+  "B",
+  "Weekly turning down; rejected at 200D/3M, MACD flipped red"
+ ],
+ "PHIN|short": [
+  "B",
+  "RS crossed down; rejected at 3M, MACD flipped red"
+ ],
+ "ATR|long": [
+  "B",
+  "RS crossed 40W, price over 40W; gap base just under 6M 148"
+ ],
+ "TREX|long": [
+  "B",
+  "Weekly reclaim; spike to 6M then pullback holding 21D"
+ ],
+ "DD|long": [
+  "B",
+  "RS crossed 40W; daily under 6M, MACD red, sector Weakening"
+ ],
+ "BALL|long": [
+  "B",
+  "Price over rising 40W, RS crossed; daily under 6M 69.6, MACD red"
+ ],
+ "JHX|long": [
+  "C",
+  "R2 0, choppy daily under 6M"
+ ],
+ "UFPI|long": [
+  "C",
+  "Below falling 40W; bounce into 200D"
+ ],
+ "KNF|short": [
+  "B",
+  "Weekly downtrend, RS lows; bounce failed, room to 6M 47.8"
+ ],
+ "IP|short": [
+  "C",
+  "Reversal bar off 3M/6M support; into the level"
+ ],
+ "MOS|short": [
+  "A",
+  "Weekly under falling 40W; bounce stalled at 50D, MACD rolling"
+ ],
+ "SMA|long": [
+  "A",
+  "Price over rising 40W, RS crossed 40W; 6M breakout, sector Leading"
+ ],
+ "AHR|long": [
+  "A",
+  "Weekly uptrend, RS blue dots; 6M breakout, 5% over 21D"
+ ],
+ "CUBE|long": [
+  "B",
+  "RS crossed 40W; daily under 6M, MACD red, sector Weakening"
+ ],
+ "SHO|long": [
+  "B",
+  "Weekly uptrend; daily stalling under 6M, MACD red"
+ ],
+ "HST|long": [
+  "B",
+  "Weekly uptrend, RS blue dots; pullback, MACD red, sector Weakening"
+ ],
+ "UDR|long": [
+  "C",
+  "Weekly at flat 40W; choppy daily"
+ ],
+ "FR|short": [
+  "B",
+  "Weekly broke 40W on gap; basing near 6M support, bounce"
+ ],
+ "SUI|short": [
+  "C",
+  "R2 0.09, chop around 21D/50D"
+ ],
+ "REG|short": [
+  "C",
+  "Weekly still over rising 40W; fights the short"
+ ],
+ "KRG|short": [
+  "B",
+  "Weekly turning down; rejected at 3M/200D, MACD red"
+ ],
+ "MTH|short": [
+  "C",
+  "Choppy, R2 0; whipsaw"
+ ],
+ "AVPT|long": [
+  "A",
+  "Price over rising 40W, RS crossed 40W; 6M breakout, sector Leading new"
+ ],
+ "EXLS|long": [
+  "B",
+  "RS crossed 40W; gap breakout over 6M, 6% over 21D"
+ ],
+ "VIA|long": [
+  "B",
+  "Strong uptrend, blue dots; daily 14% over 21D"
+ ],
+ "CDW|long": [
+  "B",
+  "RS crossed 40W; 6M breakout on gap, 9% over 21D"
+ ],
+ "APPN|long": [
+  "B",
+  "Strong uptrend; at 6M, sector Weakening"
+ ],
+ "OPLN|long": [
+  "C",
+  "Choppy range, R2 0.05"
+ ],
+ "WTRG|long": [
+  "A",
+  "Price over rising 40W, RS crossed 40W; 6M breakout, sector Leading new"
+ ],
+ "BIP|long": [
+  "B",
+  "RS crossed 40W; gap through 6M, 13% over 21D"
+ ],
+ "AWK|long": [
+  "A",
+  "RS crossed 40W, price over rising 40W; 6M breakout, sector Leading new"
+ ],
+ "DUK|long": [
+  "A",
+  "Price over rising 40W, RS crossed MA; 6M breakout, sector Leading"
+ ],
+ "CMS|long": [
+  "B",
+  "Weekly turning up, RS at MA; daily at 3M 71.7, trigger pending"
+ ],
+ "NI|long": [
+  "B",
+  "RS turning up at 40W; daily under 3M, MACD red, sector Weakening"
+ ],
+ "PEG|short": [
+  "B",
+  "Weekly under falling 40W; rally into 200D/3M, RS crossing down"
+ ],
+ "PPL|short": [
+  "B",
+  "RS crossed down under 40W; rejected under 3M/6M, MACD red, sector Lagging"
+ ],
+ "DTE|short": [
+  "B",
+  "Weekly turning down, RS crossed down; rally into 200D/3M, MACD red"
+ ],
+ "NEE|short": [
+  "B",
+  "Weekly turning down; rejected at 6M/200D, MACD red, RS crossed down"
+ ],
+ "TAP|short": [
+  "B",
+  "Weekly downtrend; rejected at 200D/6M 44, MACD red"
+ ],
+ "ARE|short": [
+  "B",
+  "Weekly downtrend; bounce into 21D, choppy"
+ ],
+ "HON|long": [
+  "C",
+  "Choppy, 11 21D crosses in 63 sessions"
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "market_note": "Breadth still constructive (656 uptrend vs 413 downtrend, 106 turning) but leadership has rotated to defensives: utilities, insurers, REITs, staples Leading while tech and energy have no short side this week; staples offered only B/B setups, left out. Earnings season over: no pair leg reports before 20 Jan. Borrow unchecked (no IBKR tools); no 8-K guidance excerpts this run.",
+ "pairs": [
+  {
+   "long": "MRSH",
+   "short": "HLNE",
+   "conviction": 4,
+   "type": "sector",
+   "split_long": 63,
+   "beta_split_long": null,
+   "net_beta": -0.51,
+   "thesis": "Broker reclaiming 40W with 6M breakout (Leading new) vs asset manager rejected at 200D, MACD flipped (Lagging new). corr 0.44; vol ratio 0.59, short leg higher vol; net beta about -0.5, short-beta heavy."
+  },
+  {
+   "long": "EXPO",
+   "short": "ALK",
+   "conviction": 4,
+   "type": "sector",
+   "split_long": 64,
+   "beta_split_long": null,
+   "net_beta": -0.55,
+   "thesis": "Consulting RS crossed 40W, 6M breakout (Leading new) vs airline rejected at 50D under falling 40W (Lagging new). corr 0.34; vol ratio 0.57; net beta about -0.6, airline beta dominates."
+  },
+  {
+   "long": "DUK",
+   "short": "DTE",
+   "conviction": 4,
+   "type": "industry",
+   "split_long": 52,
+   "beta_split_long": null,
+   "net_beta": -0.18,
+   "thesis": "Electric utilities: DUK 6M breakout with RS over MA (Leading) vs DTE rally into 200D/3M with RS crossing down (Lead family short). corr 0.72."
+  },
+  {
+   "long": "REGN",
+   "short": "MDGL",
+   "conviction": 3,
+   "type": "industry",
+   "split_long": 51,
+   "beta_split_long": null,
+   "net_beta": -0.23,
+   "thesis": "Major pharma: REGN 6M breakout over rising 40W, estimates up vs MDGL under 40W bouncing into falling 21D. corr 0.29, vol ratio 0.98."
+  },
+  {
+   "long": "AFG",
+   "short": "FBK",
+   "conviction": 3,
+   "type": "sector",
+   "split_long": 57,
+   "beta_split_long": null,
+   "net_beta": -0.22,
+   "thesis": "P&C insurer 6M breakout with blue dots (Leading new) vs regional bank under turning-down 40W (Lagging new). corr 0.43, vol ratio 0.76."
+  },
+  {
+   "long": "SN",
+   "short": "BLDR",
+   "conviction": 3,
+   "type": "sector",
+   "split_long": 60,
+   "beta_split_long": 50,
+   "net_beta": 0.16,
+   "thesis": "SN strong RS leader (Leading new), extended from 21D vs BLDR clean weekly downtrend failing at 50D (Lagging new). corr 0.51, vol ratio 0.68."
+  },
+  {
+   "long": "BALL",
+   "short": "MOS",
+   "conviction": 3,
+   "type": "sector",
+   "split_long": 65,
+   "beta_split_long": null,
+   "net_beta": -0.21,
+   "thesis": "Packaging over rising 40W, RS crossed (Leading new) vs MOS bounce stalled at 50D under falling 40W (Lagging new). corr 0.42; vol ratio 0.55 (flag)."
+  },
+  {
+   "long": "AHR",
+   "short": "ARE",
+   "conviction": 3,
+   "type": "industry",
+   "split_long": 64,
+   "beta_split_long": null,
+   "net_beta": -0.19,
+   "thesis": "REITs: AHR weekly uptrend, 6M breakout vs ARE downtrend bouncing into 21D. corr 0.43; vol ratio 0.57 (flag)."
+  },
+  {
+   "long": "SMA",
+   "short": "KRG",
+   "conviction": 3,
+   "type": "industry",
+   "split_long": 42,
+   "beta_split_long": null,
+   "net_beta": 0.05,
+   "thesis": "REITs: SMA RS crossed 40W, 6M breakout (Leading) vs KRG rejected at 3M/200D, MACD red (Lead family). corr 0.51, vol ratio 1.40."
+  },
+  {
+   "long": "AWK",
+   "short": "NEE",
+   "conviction": 3,
+   "type": "sector",
+   "split_long": 49,
+   "beta_split_long": null,
+   "net_beta": -0.21,
+   "thesis": "Water vs electric: AWK RS crossed 40W, 6M breakout (Leading new) vs NEE rejected at 6M/200D, RS crossed down (Weakening, Lead family). corr 0.70."
+  },
+  {
+   "long": "WTRG",
+   "short": "PPL",
+   "conviction": 3,
+   "type": "sector",
+   "split_long": 42,
+   "beta_split_long": null,
+   "net_beta": -0.16,
+   "thesis": "Water vs electric: WTRG 6M breakout, RS over 40W (Leading new) vs PPL RS crossed down, rejected under 3M (Lagging, Lead family). corr 0.50, vol ratio 1.37."
+  }
+ ]
+}
