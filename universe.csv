@@ -1,0 +1,1540 @@
+symbol,company,exchange,sector,industry,supersector,mcap
+AAPL,Apple Inc.,NASDAQ,Electronic Technology,Telecommunications Equipment,Technology,5026245593085.001
+GOOGL,Alphabet Inc.,NASDAQ,Technology Services,Internet Software/Services,Communication,3468203788085.9995
+NVDA,NVIDIA Corporation,NASDAQ,Electronic Technology,Semiconductors,Technology,3345320941162.0005
+MSFT,Microsoft Corporation,NASDAQ,Technology Services,Packaged Software,Technology,3341787451172.0
+AMZN,"Amazon.com, Inc.",NASDAQ,Retail Trade,Internet Retail,Consumer Discretionary,2752159852410.0
+TSLA,"Tesla, Inc.",NASDAQ,Consumer Durables,Motor Vehicles,Consumer Discretionary,1623200071834.0
+META,"Meta Platforms, Inc.",NASDAQ,Technology Services,Internet Software/Services,Communication,1599440058672.0
+AVGO,Broadcom Inc.,NASDAQ,Electronic Technology,Semiconductors,Technology,1514099891266.9998
+LLY,Eli Lilly and Company,NYSE,Health Technology,Pharmaceuticals: Major,Health Care,1339686674668.0
+WMT,Walmart Inc.,NASDAQ,Retail Trade,Specialty Stores,Consumer Discretionary,1003745301349.0
+MU,"Micron Technology, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,931341751764.0
+JPM,JP Morgan Chase & Co.,NYSE,Finance,Major Banks,Financials,844085533651.9999
+V,Visa Inc.,NYSE,Finance,Finance/Rental/Leasing,Financials,799185295120.0001
+AMD,"Advanced Micro Devices, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,739908999647.0
+XOM,ExxonMobil Holdings Corporation,NYSE,Energy Minerals,Integrated Oil,Energy,662057809934.0
+JNJ,Johnson & Johnson,NYSE,Health Technology,Pharmaceuticals: Major,Health Care,645857301691.0
+MA,Mastercard Incorporated,NYSE,Finance,Finance/Rental/Leasing,Financials,581997909579.9999
+ABBV,AbbVie Inc.,NYSE,Health Technology,Pharmaceuticals: Major,Health Care,511813252300.0
+COST,Costco Wholesale Corporation,NASDAQ,Retail Trade,Specialty Stores,Consumer Discretionary,489675655996.0
+CSCO,"Cisco Systems, Inc.",NASDAQ,Electronic Technology,Telecommunications Equipment,Technology,431540380980.0
+PLTR,Palantir Technologies Inc.,NASDAQ,Technology Services,Packaged Software,Technology,428697759165.99994
+CVX,Chevron Corporation,NYSE,Energy Minerals,Integrated Oil,Energy,417278661649.00006
+KO,Coca-Cola Company (The),NYSE,Consumer Non-Durables,Beverages: Non-Alcoholic,Consumer Staples,411778097594.99994
+PG,Procter & Gamble Company (The),NYSE,Consumer Non-Durables,Household/Personal Care,Consumer Staples,407651721083.0
+PANW,"Palo Alto Networks, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,383086797973.99994
+MRK,"Merck & Company, Inc.",NYSE,Health Technology,Pharmaceuticals: Major,Health Care,356375934001.00006
+HD,"Home Depot, Inc. (The)",NYSE,Retail Trade,Home Improvement Chains,Consumer Discretionary,356023707055.0
+GE,GE Aerospace,NYSE,Electronic Technology,Aerospace & Defense,Technology,348053604197.0
+UNH,UnitedHealth Group Incorporated,NYSE,Health Services,Managed Health Care,Health Care,324503564048.0
+BAC,Bank of America Corporation,NYSE,Finance,Major Banks,Financials,322929775204.0
+INTC,Intel Corporation,NASDAQ,Electronic Technology,Semiconductors,Technology,310980641079.0
+ORCL,Oracle Corporation,NYSE,Technology Services,Packaged Software,Technology,303280713623.0
+PM,Philip Morris International Inc,NYSE,Consumer Non-Durables,Tobacco,Consumer Staples,297110930419.0
+RTX,RTX Corporation,NYSE,Electronic Technology,Aerospace & Defense,Technology,278335600793.0
+CRWD,"CrowdStrike Holdings, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,275488763300.99994
+CAT,"Caterpillar, Inc.",NYSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,Industrials,268351530420.99997
+MS,Morgan Stanley,NYSE,Finance,Investment Managers,Financials,265561136029.0
+AMGN,Amgen Inc.,NASDAQ,Health Technology,Biotechnology,Health Care,262531399352.0
+TMO,Thermo Fisher Scientific Inc,NYSE,Health Technology,Medical Specialties,Health Care,261554556011.99994
+TXN,Texas Instruments Incorporated,NASDAQ,Electronic Technology,Semiconductors,Technology,257856850159.99997
+IBM,International Business Machines Corporation,NYSE,Technology Services,Information Technology Services,Technology,255759122752.0
+AMAT,"Applied Materials, Inc.",NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,255220932578.0
+ANET,"Arista Networks, Inc.",NYSE,Electronic Technology,Computer Peripherals,Technology,247690033348.0
+LRCX,Lam Research Corporation,NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,245462105530.0
+LIN,Linde plc,NASDAQ,Process Industries,Chemicals: Specialty,Materials,242818580179.99997
+WFC,Wells Fargo & Company,NYSE,Finance,Major Banks,Financials,241919108052.0
+NFLX,"Netflix, Inc.",NASDAQ,Technology Services,Internet Software/Services,Communication,238084789566.00003
+GS,"Goldman Sachs Group, Inc. (The)",NYSE,Finance,Investment Banks/Brokers,Financials,236372155380.0
+DELL,Dell Technologies Inc.,NYSE,Electronic Technology,Computer Processing Hardware,Technology,225821626159.0
+DIS,Walt Disney Company (The),NYSE,Consumer Services,Movies/Entertainment,Communication,222095095006.0
+GILD,"Gilead Sciences, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,216960029672.0
+GEV,GE Vernova Inc.,NYSE,Producer Manufacturing,Electrical Products,Industrials,207816485022.99997
+AXP,American Express Company,NYSE,Finance,Finance/Rental/Leasing,Financials,207227396413.0
+MCD,McDonald's Corporation,NYSE,Consumer Services,Restaurants,Consumer Discretionary,200894575602.0
+VZ,Verizon Communications Inc.,NYSE,Communications,Wireless Telecommunications,Communication,200805783265.0
+APH,Amphenol Corporation,NYSE,Electronic Technology,Electronic Components,Technology,195886497934.00003
+C,"Citigroup, Inc.",NYSE,Finance,Major Banks,Financials,192980282836.0
+KLAC,KLA Corporation,NASDAQ,Electronic Technology,Semiconductors,Technology,189776465949.0
+PEP,"PepsiCo, Inc.",NASDAQ,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,188289933754.0
+WELL,Welltower Inc.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,186417602806.0
+BLK,"BlackRock, Inc.",NYSE,Finance,Investment Managers,Financials,185476125878.0
+NEE,"NextEra Energy, Inc.",NYSE,Utilities,Electric Utilities,Utilities,183388433733.99997
+SHOP,Shopify Inc.,NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,182261567604.23956
+DE,Deere & Company,NYSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,Industrials,180692148630.99997
+ABT,Abbott Laboratories,NYSE,Health Technology,Medical Specialties,Health Care,179792858499.0
+UNP,Union Pacific Corporation,NYSE,Transportation,Railroads,Industrials,179606243328.00003
+TMUS,"T-Mobile US, Inc.",NASDAQ,Communications,Wireless Telecommunications,Communication,178137868344.99997
+QCOM,QUALCOMM Incorporated,NASDAQ,Electronic Technology,Semiconductors,Technology,173307901306.00003
+ADI,"Analog Devices, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,168980176168.0
+PFE,"Pfizer, Inc.",NYSE,Health Technology,Pharmaceuticals: Major,Health Care,164497775940.00003
+DHR,Danaher Corporation,NYSE,Health Technology,Medical Specialties,Health Care,163641273667.0
+COP,ConocoPhillips,NYSE,Energy Minerals,Oil & Gas Production,Energy,162370062350.0
+SCHW,Charles Schwab Corporation (The),NYSE,Finance,Investment Banks/Brokers,Financials,155150830239.0
+T,AT&T Inc.,NYSE,Communications,Wireless Telecommunications,Communication,154265243622.00003
+TJX,"TJX Companies, Inc. (The)",NYSE,Retail Trade,Apparel/Footwear Retail,Consumer Discretionary,151899883913.0
+ACN,Accenture plc,NYSE,Technology Services,Information Technology Services,Technology,151678126090.00003
+BX,Blackstone Inc.,NYSE,Finance,Investment Managers,Financials,150445433477.00003
+ISRG,"Intuitive Surgical, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,146155387990.99997
+LMT,Lockheed Martin Corporation,NYSE,Electronic Technology,Aerospace & Defense,Technology,144865315574.0
+CB,Chubb Limited,NYSE,Finance,Property/Casualty Insurance,Financials,144154673549.0
+CRM,"Salesforce, Inc.",NYSE,Technology Services,Packaged Software,Technology,143463076599.0
+VRTX,Vertex Pharmaceuticals Incorporated,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,138771317268.99997
+NET,"Cloudflare, Inc.",NYSE,Technology Services,Information Technology Services,Technology,136675604018.00002
+SPGI,S&P Global Inc.,NYSE,Commercial Services,Financial Publishing/Services,Industrials,136009482198.0
+LOW,"Lowe's Companies, Inc.",NYSE,Retail Trade,Home Improvement Chains,Consumer Discretionary,134387805820.00002
+BA,Boeing Company (The),NYSE,Electronic Technology,Aerospace & Defense,Technology,134312346576.99998
+MRVL,"Marvell Technology, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,133407367070.00002
+ETN,"Eaton Corporation, PLC",NYSE,Producer Manufacturing,Electrical Products,Industrials,133170029526.00002
+BMY,Bristol-Myers Squibb Company,NYSE,Health Technology,Pharmaceuticals: Major,Health Care,132620282090.99998
+PGR,Progressive Corporation (The),NYSE,Finance,Multi-Line Insurance,Financials,132385736913.0
+MO,"Altria Group, Inc.",NYSE,Consumer Non-Durables,Tobacco,Consumer Staples,131877274581.00002
+UBER,"Uber Technologies, Inc.",NYSE,Transportation,Other Transportation,Industrials,131824934497.00002
+FTNT,"Fortinet, Inc.",NASDAQ,Technology Services,Information Technology Services,Technology,130962017899.0
+SCCO,Southern Copper Corporation,NYSE,Non-Energy Minerals,Other Metals/Minerals,Materials,130306430911.00002
+SPOT,Spotify Technology S.A.,NYSE,Technology Services,Internet Software/Services,Communication,129812936708.99998
+APP,Applovin Corporation,NASDAQ,Technology Services,Packaged Software,Technology,128384086919.00002
+IBKR,"Interactive Brokers Group, Inc.",NASDAQ,Finance,Investment Banks/Brokers,Financials,127668018339.68001
+ADP,"Automatic Data Processing, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,126346702180.0
+SBUX,Starbucks Corporation,NASDAQ,Consumer Services,Restaurants,Consumer Discretionary,124692737461.0
+STX,Seagate Technology Holdings PLC,NASDAQ,Electronic Technology,Computer Peripherals,Technology,124679229730.0
+PLD,"Prologis, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,124465108298.00002
+MCK,McKesson Corporation,NYSE,Distribution Services,Medical Distributors,Health Care,123977372556.0
+SYK,Stryker Corporation,NYSE,Health Technology,Medical Specialties,Health Care,120408762655.0
+PH,Parker-Hannifin Corporation,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,119930657817.0
+NEM,Newmont Corporation,NYSE,Non-Energy Minerals,Precious Metals,Materials,118914882462.0
+WDC,Western Digital Corporation,NASDAQ,Electronic Technology,Computer Peripherals,Technology,118151403280.0
+SNDK,Sandisk Corporation,NASDAQ,Electronic Technology,Computer Peripherals,Technology,116631735347.00002
+MDT,Medtronic plc.,NYSE,Health Technology,Medical Specialties,Health Care,115354746989.00002
+CME,CME Group Inc.,NASDAQ,Finance,Investment Banks/Brokers,Financials,114334821016.0
+BKNG,Booking Holdings Inc. Common Stock,NASDAQ,Consumer Services,Other Consumer Services,Consumer Discretionary,111927035552.99998
+SO,Southern Company (The),NYSE,Utilities,Electric Utilities,Utilities,111559487355.0
+CVS,CVS Health Corporation,NYSE,Retail Trade,Drugstore Chains,Health Care,110098762529.0
+MAR,Marriott International,NASDAQ,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,108932083704.0
+ABNB,"Airbnb, Inc.",NASDAQ,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,107688101329.0
+COF,Capital One Financial Corporation,NYSE,Finance,Major Banks,Financials,106525501929.99998
+REGN,"Regeneron Pharmaceuticals, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,105379351853.99998
+SNOW,Snowflake Inc.,NYSE,Technology Services,Packaged Software,Technology,103437429282.0
+DUK,Duke Energy Corporation (Holding Company),NYSE,Utilities,Electric Utilities,Utilities,103054046300.0
+MRNA,"Moderna, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,102506675484.0
+MPC,Marathon Petroleum Corporation,NYSE,Energy Minerals,Oil Refining/Marketing,Energy,102435317090.0
+MRSH,Marsh,NYSE,Finance,Insurance Brokers/Services,Financials,102368720667.0
+GD,General Dynamics Corporation,NYSE,Electronic Technology,Aerospace & Defense,Technology,101904064736.99998
+UPS,"United Parcel Service, Inc.",NYSE,Transportation,Air Freight/Couriers,Industrials,101409995260.0
+EQIX,"Equinix, Inc.",NASDAQ,Finance,Real Estate Investment Trusts,Real Estate,100425631727.99998
+VLO,Valero Energy Corporation,NYSE,Energy Minerals,Oil Refining/Marketing,Energy,99388823625.0
+MMM,3M Company,NYSE,Producer Manufacturing,Industrial Conglomerates,Industrials,99232739932.0
+PWR,"Quanta Services, Inc.",NYSE,Industrial Services,Engineering & Construction,Industrials,98670920980.0
+ICE,Intercontinental Exchange Inc.,NYSE,Finance,Investment Banks/Brokers,Financials,98632932581.99998
+BNY,The Bank of New York Mellon Corporation,NYSE,Finance,Investment Banks/Brokers,Financials,98337386165.0
+HCA,"HCA Healthcare, Inc.",NYSE,Health Services,Hospital/Nursing Management,Health Care,98311079157.0
+PSX,Phillips 66,NYSE,Energy Minerals,Oil Refining/Marketing,Energy,98231930108.0
+GLW,Corning Incorporated,NYSE,Electronic Technology,Electronic Components,Technology,97278029089.0
+WM,"Waste Management, Inc.",NYSE,Industrial Services,Environmental Services,Industrials,97189925982.0
+CSX,CSX Corporation,NASDAQ,Transportation,Railroads,Industrials,96520330529.0
+MSI,"Motorola Solutions, Inc.",NYSE,Electronic Technology,Telecommunications Equipment,Technology,93739378323.0
+TT,Trane Technologies plc,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,92450448171.0
+EMR,Emerson Electric Company,NYSE,Electronic Technology,Electronic Equipment/Instruments,Technology,91605221579.0
+WMB,"Williams Companies, Inc. (The)",NYSE,Industrial Services,Oil & Gas Pipelines,Energy,91389801913.0
+HWM,Howmet Aerospace Inc.,NYSE,Electronic Technology,Aerospace & Defense,Technology,90921094635.00002
+MNST,Monster Beverage Corporation,NASDAQ,Consumer Non-Durables,Beverages: Non-Alcoholic,Consumer Staples,88381662600.0
+USB,U.S. Bancorp,NYSE,Finance,Major Banks,Financials,88381608571.99998
+CTAS,Cintas Corporation,NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,88301563512.99998
+RCL,Royal Caribbean Cruises Ltd.,NYSE,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,88163772331.99998
+ECL,Ecolab Inc.,NYSE,Process Industries,Chemicals: Specialty,Materials,87878963685.0
+NOW,"ServiceNow, Inc.",NYSE,Technology Services,Packaged Software,Technology,87669479049.99998
+SHW,Sherwin-Williams Company (The),NYSE,Process Industries,Industrial Specialties,Materials,87575676727.0
+CEG,Constellation Energy Corporation,NASDAQ,Utilities,Electric Utilities,Utilities,87216487015.00002
+AMT,American Tower Corporation (REIT),NYSE,Finance,Real Estate Investment Trusts,Real Estate,87085518816.0
+CMCSA,Comcast Corporation,NASDAQ,Consumer Services,Cable/Satellite TV,Communication,86822108863.99998
+JCI,Johnson Controls International plc,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,86602820505.0
+BAM,Brookfield Asset Management Inc,NYSE,Finance,Investment Managers,Financials,86541083018.5395
+ADBE,Adobe Inc.,NASDAQ,Technology Services,Packaged Software,Technology,85079125044.0
+MCO,Moody's Corporation,NYSE,Commercial Services,Financial Publishing/Services,Industrials,84746666261.99998
+KKR,KKR & Co. Inc.,NYSE,Finance,Investment Managers,Financials,84548065703.0
+PNC,"PNC Financial Services Group, Inc. (The)",NYSE,Finance,Major Banks,Financials,84442300087.0
+MDLZ,"Mondelez International, Inc.",NASDAQ,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,84216225803.0
+ELV,"Elevance Health, Inc.",NYSE,Health Services,Managed Health Care,Health Care,84037098273.0
+TRV,"The Travelers Companies, Inc.",NYSE,Finance,Property/Casualty Insurance,Financials,83560726112.0
+NOC,Northrop Grumman Corporation,NYSE,Electronic Technology,Aerospace & Defense,Technology,83363437267.0
+HLT,Hilton Worldwide Holdings Inc.,NASDAQ,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,82291013172.0
+ITW,Illinois Tool Works Inc.,NYSE,Producer Manufacturing,Auto Parts: OEM,Industrials,81914972641.00002
+CVNA,Carvana Co.,NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,80736647643.0
+EPD,Enterprise Products Partners L.P.,NYSE,Industrial Services,Oil & Gas Pipelines,Energy,80355088856.00002
+CDNS,"Cadence Design Systems, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,80288780997.0
+TGT,Target Corporation,NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,80062915986.00002
+CL,Colgate-Palmolive Company,NYSE,Consumer Non-Durables,Household/Personal Care,Consumer Staples,78760721741.0
+SNPS,"Synopsys, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,77890715666.0
+EOG,"EOG Resources, Inc.",NYSE,Energy Minerals,Integrated Oil,Energy,77725967106.0
+FCX,"Freeport-McMoRan, Inc.",NYSE,Non-Energy Minerals,Other Metals/Minerals,Materials,77572644031.0
+RSG,"Republic Services, Inc.",NYSE,Industrial Services,Environmental Services,Industrials,76555944582.0
+NSC,Norfolk Southern Corporation,NYSE,Transportation,Railroads,Industrials,76124841183.0
+FDX,FedEx Corporation,NYSE,Transportation,Air Freight/Couriers,Industrials,75946166903.00002
+MELI,"MercadoLibre, Inc.",NASDAQ,Retail Trade,Internet Retail,Consumer Discretionary,75007945795.0
+SPG,"Simon Property Group, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,75001486392.0
+DASH,"DoorDash, Inc.",NASDAQ,Transportation,Air Freight/Couriers,Industrials,74726822245.0
+AJG,Arthur J. Gallagher & Co.,NYSE,Finance,Insurance Brokers/Services,Financials,74553423408.0
+KMI,"Kinder Morgan, Inc.",NYSE,Industrial Services,Oil & Gas Pipelines,Energy,74026979464.00002
+HON,Honeywell International Inc.,NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,73862023806.0
+VRT,"Vertiv Holdings, LLC",NYSE,Electronic Technology,Electronic Production Equipment,Technology,73754465337.0
+ORLY,"O'Reilly Automotive, Inc.",NASDAQ,Retail Trade,Specialty Stores,Consumer Discretionary,73042580973.99998
+INTU,Intuit Inc.,NASDAQ,Technology Services,Packaged Software,Technology,72888788490.00002
+CI,The Cigna Group,NYSE,Health Services,Managed Health Care,Health Care,72152273861.0
+SLB,SLB Limited,NYSE,Industrial Services,Contract Drilling,Energy,71484117034.0
+GM,General Motors Company,NASDAQ,Consumer Durables,Motor Vehicles,Consumer Discretionary,71187136598.0
+APO,"Apollo Global Management, Inc. (New)",NYSE,Finance,Investment Managers,Financials,71153028603.0
+APD,"Air Products and Chemicals, Inc.",NYSE,Process Industries,Chemicals: Specialty,Materials,70923398119.0
+AON,Aon plc,NYSE,Finance,Insurance Brokers/Services,Financials,70726833236.0
+AEP,"American Electric Power Company, Inc.",NASDAQ,Utilities,Electric Utilities,Utilities,70614167394.0
+URI,"United Rentals, Inc.",NYSE,Finance,Finance/Rental/Leasing,Financials,70444362601.99998
+GWW,"W.W. Grainger, Inc.",NYSE,Distribution Services,Wholesale Distributors,Industrials,69314900705.0
+COR,"Cencora, Inc.",NYSE,Distribution Services,Medical Distributors,Health Care,68310166962.000015
+NXPI,NXP Semiconductors N.V.,NASDAQ,Electronic Technology,Semiconductors,Technology,67701431568.0
+DDOG,"Datadog, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,67363496856.0
+KMB,Kimberly-Clark Corporation,NASDAQ,Consumer Non-Durables,Household/Personal Care,Consumer Staples,67363134848.99999
+TRGP,"Targa Resources, Inc.",NYSE,Utilities,Gas Distributors,Utilities,66932194199.00001
+TDG,Transdigm Group Inc.,NYSE,Electronic Technology,Aerospace & Defense,Technology,66426001456.0
+LNG,"Cheniere Energy, Inc.",NYSE,Industrial Services,Oil & Gas Pipelines,Energy,66286626026.0
+ET,Energy Transfer LP,AMEX,Industrial Services,Oil & Gas Pipelines,Energy,66179478484.99999
+ALL,Allstate Corporation (The),NYSE,Finance,Multi-Line Insurance,Financials,66165523667.0
+ROST,"Ross Stores, Inc.",NASDAQ,Retail Trade,Apparel/Footwear Retail,Consumer Discretionary,65497473829.0
+MPWR,"Monolithic Power Systems, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,65336441929.0
+BSX,Boston Scientific Corporation,NYSE,Health Technology,Medical Specialties,Health Care,65182814568.0
+DLR,"Digital Realty Trust, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,64095967643.0
+CRH,CRH PLC,NYSE,Non-Energy Minerals,Construction Materials,Materials,63908720247.99999
+BE,Bloom Energy Corporation,NYSE,Electronic Technology,Electronic Production Equipment,Technology,63716968889.00001
+PSA,Public Storage,NYSE,Finance,Real Estate Investment Trusts,Real Estate,63190460481.0
+MET,"MetLife, Inc.",NYSE,Finance,Multi-Line Insurance,Financials,62548845295.0
+CAH,"Cardinal Health, Inc.",NYSE,Distribution Services,Medical Distributors,Health Care,62432319230.0
+FAST,Fastenal Company,NASDAQ,Distribution Services,Wholesale Distributors,Industrials,62332893339.0
+HOOD,"Robinhood Markets, Inc.",NASDAQ,Finance,Investment Banks/Brokers,Financials,62187922550.00001
+TEL,TE Connectivity plc,NYSE,Electronic Technology,Semiconductors,Technology,62101025543.00001
+EW,Edwards Lifesciences Corporation,NYSE,Health Technology,Medical Specialties,Health Care,61910248947.00001
+NDAQ,"Nasdaq, Inc.",NASDAQ,Finance,Investment Banks/Brokers,Financials,61734057188.0
+NUE,Nucor Corporation,NYSE,Non-Energy Minerals,Steel,Materials,61670693948.0
+AFL,AFLAC Incorporated,NYSE,Finance,Multi-Line Insurance,Financials,61281814951.0
+CMI,Cummins Inc.,NYSE,Producer Manufacturing,Auto Parts: OEM,Industrials,60869438098.00001
+D,"Dominion Energy, Inc.",NYSE,Utilities,Electric Utilities,Utilities,60839581379.0
+HPE,Hewlett Packard Enterprise Company,NYSE,Electronic Technology,Computer Processing Hardware,Technology,60825521606.0
+PCAR,PACCAR Inc.,NASDAQ,Producer Manufacturing,Trucks/Construction/Farm Machinery,Industrials,59858389986.0
+BDX,"Becton, Dickinson and Company",NYSE,Health Technology,Medical Specialties,Health Care,58986557346.0
+MPLX,MPLX LP,NYSE,Industrial Services,Oil & Gas Pipelines,Energy,58319966302.0
+OKE,"ONEOK, Inc.",NYSE,Utilities,Gas Distributors,Utilities,58102314809.00001
+NU,Nu Holdings Ltd.,NYSE,Finance,Regional Banks,Financials,58014025050.99999
+O,Realty Income Corporation,NYSE,Finance,Real Estate Investment Trusts,Real Estate,57297573486.0
+IDXX,"IDEXX Laboratories, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,56806472535.0
+GRMN,Garmin Ltd.,NYSE,Electronic Technology,Telecommunications Equipment,Technology,55885487989.00001
+AME,"AMETEK, Inc.",NYSE,Producer Manufacturing,Electrical Products,Industrials,55384882689.00001
+TFC,Truist Financial Corporation,NYSE,Finance,Regional Banks,Financials,55250313563.99999
+DAL,"Delta Air Lines, Inc.",NYSE,Transportation,Airlines,Industrials,54856730229.0
+OXY,Occidental Petroleum Corporation,NYSE,Energy Minerals,Integrated Oil,Energy,54554260318.0
+SRE,DBA Sempra,NYSE,Utilities,Gas Distributors,Utilities,53508670162.00001
+CCEP,Coca-Cola Europacific Partners plc,NASDAQ,Consumer Non-Durables,Beverages: Non-Alcoholic,Consumer Staples,53056825835.00001
+ETR,Entergy Corporation,NYSE,Utilities,Electric Utilities,Utilities,52546648740.99999
+XEL,Xcel Energy Inc.,NASDAQ,Utilities,Electric Utilities,Utilities,52479656459.0
+LITE,Lumentum Holdings Inc.,NASDAQ,Producer Manufacturing,Electrical Products,Industrials,52412806794.0
+A,"Agilent Technologies, Inc.",NYSE,Health Technology,Medical Specialties,Health Care,51964571719.0
+NKE,"Nike, Inc.",NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,51599633491.0
+HUM,Humana Inc.,NYSE,Health Services,Managed Health Care,Health Care,51597554869.99999
+MDLN,Medline Inc.,NASDAQ,Health Technology,Medical Specialties,Health Care,51534283983.00001
+VMRK,Vivmark Residential,NYSE,Finance,Real Estate Investment Trusts,Real Estate,51438877518.0
+FANG,"Diamondback Energy, Inc.",NASDAQ,Energy Minerals,Oil & Gas Production,Energy,50911838836.0
+ADSK,"Autodesk, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,50304801270.00001
+LHX,"L3Harris Technologies, Inc.",NYSE,Electronic Technology,Aerospace & Defense,Technology,50302125902.99999
+FERG,Ferguson Enterprises Inc.,NYSE,Distribution Services,Wholesale Distributors,Industrials,50122065922.0
+WAB,Westinghouse Air Brake Technologies Corporation,NYSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,Industrials,50115860448.00001
+DVN,Devon Energy Corporation,NYSE,Energy Minerals,Integrated Oil,Energy,49680143608.0
+KEYS,Keysight Technologies Inc.,NYSE,Electronic Technology,Electronic Equipment/Instruments,Technology,49566622560.0
+VTR,"Ventas, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,49019562311.0
+CMG,"Chipotle Mexican Grill, Inc.",NYSE,Consumer Services,Restaurants,Consumer Discretionary,48891284737.00001
+ROP,"Roper Technologies, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,48782375226.99999
+ZS,"Zscaler, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,48736378920.0
+BKR,Baker Hughes Company,NASDAQ,Industrial Services,Contract Drilling,Energy,48571468854.0
+COHR,Coherent Corp.,NYSE,Electronic Technology,Semiconductors,Technology,48117005928.99999
+KDP,Keurig Dr Pepper Inc.,NASDAQ,Consumer Non-Durables,Beverages: Non-Alcoholic,Consumer Staples,47850944280.0
+F,Ford Motor Company,NYSE,Consumer Durables,Motor Vehicles,Consumer Discretionary,47838744475.0
+WAT,Waters Corporation,NYSE,Health Technology,Medical Specialties,Health Care,47810061743.0
+PYPL,"PayPal Holdings, Inc.",NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,47771158888.0
+EXC,Exelon Corporation,NASDAQ,Utilities,Electric Utilities,Utilities,47563852695.0
+EBAY,eBay Inc.,NASDAQ,Retail Trade,Internet Retail,Consumer Discretionary,47416390938.0
+MSCI,MSCI Inc.,NYSE,Technology Services,Data Processing Services,Technology,47241477905.0
+XYZ,"Block, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,46511925733.999985
+CARR,Carrier Global Corporation,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,45849699326.00001
+YUM,"Yum! Brands, Inc.",NYSE,Consumer Services,Restaurants,Consumer Discretionary,45228412892.0
+ED,"Consolidated Edison, Inc.",NYSE,Utilities,Electric Utilities,Utilities,45163267982.99999
+LYV,"Live Nation Entertainment, Inc.",NYSE,Consumer Services,Movies/Entertainment,Communication,45159228857.0
+VIK,Viking Holdings Ltd,NYSE,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,45025298174.00001
+FITB,Fifth Third Bancorp,NYSE,Finance,Regional Banks,Financials,44802758036.0
+BIIB,Biogen Inc.,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,44573710688.0
+VEEV,Veeva Systems Inc.,NYSE,Technology Services,Packaged Software,Technology,44481218489.0
+NTRA,"Natera, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,44448234297.00001
+STT,State Street Corporation,NYSE,Finance,Investment Banks/Brokers,Financials,44400414943.0
+ROK,"Rockwell Automation, Inc.",NYSE,Producer Manufacturing,Electrical Products,Industrials,44191037040.00001
+VST,Vistra Corp.,NYSE,Utilities,Electric Utilities,Utilities,43798884984.99999
+IQV,"IQVIA Holdings, Inc.",NYSE,Health Technology,Biotechnology,Health Care,43701663602.0
+TTWO,"Take-Two Interactive Software, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,43504670725.00001
+RKT,"Rocket Companies, Inc.",NYSE,Finance,Finance/Rental/Leasing,Financials,43192787834.00001
+AMP,"Ameriprise Financial, Inc.",NYSE,Finance,Investment Managers,Financials,43191807836.0
+HEI,Heico Corporation,NYSE,Electronic Technology,Aerospace & Defense,Technology,42758783998.0
+RBLX,Roblox Corporation,NYSE,Technology Services,Packaged Software,Technology,42756715912.0
+AU,AngloGold Ashanti PLC,NYSE,Non-Energy Minerals,Precious Metals,Materials,41870171751.0
+RPRX,Royalty Pharma plc,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,41739197823.0
+AIG,"American International Group, Inc. New",NYSE,Finance,Multi-Line Insurance,Financials,41604722031.0
+PAYX,"Paychex, Inc.",NASDAQ,Technology Services,Data Processing Services,Technology,41396969037.00001
+FIX,"Comfort Systems USA, Inc.",NYSE,Industrial Services,Engineering & Construction,Industrials,41394269880.0
+EL,"Estee Lauder Companies, Inc. (The)",NYSE,Consumer Non-Durables,Household/Personal Care,Consumer Staples,41316540640.99999
+WDAY,"Workday, Inc.",NASDAQ,Technology Services,Information Technology Services,Technology,41297761017.0
+SYY,Sysco Corporation,NYSE,Distribution Services,Food Distributors,Consumer Staples,41045533946.00001
+KR,Kroger Company (The),NYSE,Retail Trade,Food Retail,Consumer Staples,40984901779.0
+PRU,"Prudential Financial, Inc.",NYSE,Finance,Life/Health Insurance,Financials,40889029686.00001
+RVMD,"Revolution Medicines, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Other,Health Care,40515880443.0
+DHI,"D.R. Horton, Inc.",NYSE,Consumer Durables,Homebuilding,Consumer Discretionary,40037649531.00001
+OKTA,"Okta, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,39964024823.0
+MLM,"Martin Marietta Materials, Inc.",NYSE,Non-Energy Minerals,Construction Materials,Materials,39541165501.0
+CIEN,Ciena Corporation,NYSE,Electronic Technology,Telecommunications Equipment,Technology,39424191565.00001
+TKO,"TKO Group Holdings, Inc.",NYSE,Consumer Services,Movies/Entertainment,Communication,39298340687.0
+WEC,"WEC Energy Group, Inc.",NYSE,Utilities,Electric Utilities,Utilities,39255365919.00001
+CBRE,CBRE Group Inc,NYSE,Finance,Real Estate Development,Real Estate,39217747389.99999
+CCL,Carnival Corporation Ltd.,NYSE,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,39020585933.0
+GEHC,GE HealthCare Technologies Inc.,NASDAQ,Health Technology,Medical Specialties,Health Care,38020269974.0
+PEG,Public Service Enterprise Group Incorporated,NYSE,Utilities,Electric Utilities,Utilities,38016786337.0
+VMC,Vulcan Materials Company (Holding Company),NYSE,Non-Energy Minerals,Construction Materials,Materials,37495821924.99999
+ODFL,"Old Dominion Freight Line, Inc.",NASDAQ,Transportation,Trucking,Industrials,37482775770.0
+INSM,Insmed Incorporated,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,37467502480.00001
+P,"Everpure, Inc.",NYSE,Electronic Technology,Computer Peripherals,Technology,37458078011.99999
+FOX,Fox Corporation,NASDAQ,Consumer Services,Broadcasting,Communication,37163072166.0
+SN,"SharkNinja, Inc.",NYSE,Consumer Durables,Electronics/Appliances,Consumer Discretionary,37018858704.0
+TER,"Teradyne, Inc.",NASDAQ,Electronic Technology,Electronic Production Equipment,Technology,36782993433.0
+BIP,Brookfield Infrastructure Partners Inc.,NYSE,Utilities,Alternative Power Generation,Utilities,36718715405.0
+CCI,Crown Castle Inc.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,36548835830.00001
+QSR,Restaurant Brands International Inc.,NYSE,Consumer Services,Restaurants,Consumer Discretionary,36467692299.0
+HIG,"The Hartford Insurance Group, Inc.",NYSE,Finance,Property/Casualty Insurance,Financials,35959079029.0
+HSY,The Hershey Company,NYSE,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,35887106038.0
+RKLB,Rocket Lab Corporation,NASDAQ,Electronic Technology,Aerospace & Defense,Technology,35348931091.0
+ALAB,"Astera Labs, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,35206351881.00001
+UAL,"United Airlines Holdings, Inc.",NASDAQ,Transportation,Airlines,Industrials,34750702444.00001
+TEAM,Atlassian Corporation,NASDAQ,Technology Services,Packaged Software,Technology,34365337991.0
+ACGL,Arch Capital Group Ltd.,NASDAQ,Finance,Multi-Line Insurance,Financials,34297348924.0
+ROIV,Roivant Sciences Ltd.,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,34192054415.999996
+MCHP,Microchip Technology Incorporated,NASDAQ,Electronic Technology,Semiconductors,Technology,34013977051.000008
+IR,Ingersoll Rand Inc.,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,33743818718.0
+EXR,Extra Space Storage Inc,NYSE,Finance,Real Estate Investment Trusts,Real Estate,33735387687.0
+RMD,ResMed Inc.,NYSE,Health Technology,Medical Specialties,Health Care,33712686459.999996
+NTAP,"NetApp, Inc.",NASDAQ,Electronic Technology,Computer Peripherals,Technology,33699032967.0
+STLD,"Steel Dynamics, Inc.",NASDAQ,Non-Energy Minerals,Steel,Materials,33123874607.999992
+ZTS,Zoetis Inc.,NYSE,Health Technology,Pharmaceuticals: Major,Health Care,33114767212.0
+WTW,Willis Towers Watson Public Limited Company,NASDAQ,Finance,Insurance Brokers/Services,Financials,32793013017.0
+SKYD,Skydance Corporation,NYSE,Consumer Services,Cable/Satellite TV,Communication,32333467014.999996
+CNC,Centene Corporation,NYSE,Health Services,Managed Health Care,Health Care,32313086252.000004
+PCG,Pacific Gas & Electric Co.,NYSE,Utilities,Electric Utilities,Utilities,32089399874.999996
+ILMN,"Illumina, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,31865399356.999996
+AEE,Ameren Corporation,NYSE,Utilities,Electric Utilities,Utilities,31504410591.999996
+IRM,Iron Mountain Incorporated (Delaware),NYSE,Finance,Real Estate Investment Trusts,Real Estate,31439332113.0
+ADM,Archer-Daniels-Midland Company,NYSE,Process Industries,Agricultural Commodities/Milling,Materials,31420183290.000004
+EQT,EQT Corporation,NYSE,Energy Minerals,Integrated Oil,Energy,31396325458.0
+AWK,"American Water Works Company, Inc.",NYSE,Utilities,Water Utilities,Utilities,31267394474.999996
+TDY,Teledyne Technologies Incorporated,NYSE,Electronic Technology,Aerospace & Defense,Technology,31019338502.999996
+LH,Labcorp Holdings Inc.,NYSE,Health Services,Medical/Nursing Services,Health Care,31004593744.000004
+RJF,"Raymond James Financial, Inc.",NYSE,Finance,Investment Managers,Financials,30893960366.999996
+ARES,Ares Management Corporation,NYSE,Finance,Investment Managers,Financials,30875013771.0
+VG,"Venture Global, Inc.",NYSE,Industrial Services,Oil & Gas Pipelines,Energy,30816023351.0
+EXPE,"Expedia Group, Inc.",NASDAQ,Consumer Services,Other Consumer Services,Consumer Discretionary,30619326566.000004
+NTRS,Northern Trust Corporation,NASDAQ,Finance,Investment Managers,Financials,30500238622.000004
+TW,Tradeweb Markets Inc.,NASDAQ,Finance,Investment Banks/Brokers,Financials,30483866128.999996
+VRSN,"VeriSign, Inc.",NASDAQ,Technology Services,Internet Software/Services,Communication,30266574175.0
+KHC,The Kraft Heinz Company,NYSE,Consumer Non-Durables,Food: Major Diversified,Consumer Staples,30234993219.999996
+DG,Dollar General Corporation,NYSE,Retail Trade,Discount Stores,Consumer Discretionary,30174779259.999996
+OTIS,Otis Worldwide Corporation,NYSE,Industrial Services,Engineering & Construction,Industrials,30167500018.999996
+AXON,"Axon Enterprise, Inc.",NASDAQ,Electronic Technology,Aerospace & Defense,Technology,29897205880.000004
+CPAY,"Corpay, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,29787202798.999996
+NBIS,Nebius Group N.V.,NASDAQ,Technology Services,Packaged Software,Technology,29773529821.0
+DGX,Quest Diagnostics Incorporated,NYSE,Health Services,Services to the Health Industry,Health Care,29745856361.0
+MTB,M&T Bank Corporation,NYSE,Finance,Regional Banks,Financials,29688058325.999996
+CTSH,Cognizant Technology Solutions Corporation,NASDAQ,Technology Services,Information Technology Services,Technology,29512947225.999996
+ATO,Atmos Energy Corporation,NYSE,Utilities,Gas Distributors,Utilities,29385173998.0
+EME,"EMCOR Group, Inc.",NYSE,Industrial Services,Engineering & Construction,Industrials,29326063117.000004
+VLTO,Veralto Corp,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,29257256903.0
+TWLO,Twilio Inc.,NYSE,Technology Services,Packaged Software,Technology,29202951697.0
+CPNG,"Coupang, Inc.",NYSE,Retail Trade,Internet Retail,Consumer Discretionary,29017299406.999996
+CINF,Cincinnati Financial Corporation,NASDAQ,Finance,Multi-Line Insurance,Financials,28952049213.0
+HBAN,Huntington Bancshares Incorporated,NASDAQ,Finance,Major Banks,Financials,28820037445.0
+DTE,DTE Energy Company,NYSE,Utilities,Electric Utilities,Utilities,28738993030.000004
+FISV,"Fiserv, Inc.",NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,28735896977.0
+WRB,W.R. Berkley Corporation,NYSE,Finance,Multi-Line Insurance,Financials,28565847912.0
+DLTR,"Dollar Tree, Inc.",NASDAQ,Retail Trade,Discount Stores,Consumer Discretionary,28412220863.0
+HPQ,HP Inc.,NYSE,Electronic Technology,Computer Processing Hardware,Technology,28406416992.0
+ULTA,"Ulta Beauty, Inc.",NASDAQ,Retail Trade,Specialty Stores,Consumer Discretionary,28294054165.0
+DOV,Dover Corporation,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,28080582954.0
+BAP,Credicorp Ltd.,NYSE,Finance,Major Banks,Financials,27990432102.0
+CNP,"CenterPoint Energy, Inc (Holding Co)",NYSE,Utilities,Electric Utilities,Utilities,27761399976.000004
+PPG,"PPG Industries, Inc.",NYSE,Process Industries,Industrial Specialties,Materials,27709695774.0
+DRI,"Darden Restaurants, Inc.",NYSE,Consumer Services,Restaurants,Consumer Discretionary,27508513241.0
+ATI,ATI Inc.,NYSE,Non-Energy Minerals,Other Metals/Minerals,Materials,27475574715.999992
+FE,FirstEnergy Corp.,NYSE,Utilities,Electric Utilities,Utilities,27416125968.999996
+FLEX,Flex Ltd.,NASDAQ,Electronic Technology,Electronic Production Equipment,Technology,27332712366.0
+ES,Eversource Energy (D/B/A),NYSE,Utilities,Electric Utilities,Utilities,27240241020.0
+MSTR,Strategy Inc,NASDAQ,Finance,Financial Conglomerates,Financials,27199621137.0
+VICI,VICI Properties Inc.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,27174792235.0
+DXCM,"DexCom, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,27046400027.0
+CHD,"Church & Dwight Company, Inc.",NYSE,Consumer Non-Durables,Household/Personal Care,Consumer Staples,26971380813.0
+PPL,PPL Corporation,NYSE,Utilities,Electric Utilities,Utilities,26963426064.0
+EXPD,"Expeditors International of Washington, Inc.",NYSE,Transportation,Air Freight/Couriers,Industrials,26722035941.0
+CASY,"Caseys General Stores, Inc.",NASDAQ,Retail Trade,Specialty Stores,Consumer Discretionary,26704460533.000004
+CRWV,"CoreWeave, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,26660665738.999996
+AER,AerCap Holdings N.V.,NYSE,Finance,Finance/Rental/Leasing,Financials,26392397186.0
+ECHO,EchoStar Corporation,NASDAQ,Consumer Services,Cable/Satellite TV,Communication,26359709855.000004
+CPRT,"Copart, Inc.",NASDAQ,Retail Trade,Specialty Stores,Consumer Discretionary,26290606599.0
+HAL,Halliburton Company,NYSE,Industrial Services,Oilfield Services/Equipment,Energy,26186819886.0
+ZM,"Zoom Communications, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,26106303176.999996
+VRSK,"Verisk Analytics, Inc.",NASDAQ,Technology Services,Data Processing Services,Technology,25980563789.0
+ON,ON Semiconductor Corporation,NASDAQ,Electronic Technology,Semiconductors,Technology,25844596712.0
+RBRK,"Rubrik, Inc.",NYSE,Technology Services,Information Technology Services,Technology,25659967352.0
+WST,"West Pharmaceutical Services, Inc.",NYSE,Health Technology,Medical Specialties,Health Care,25553758830.0
+OMC,Omnicom Group Inc.,NYSE,Commercial Services,Advertising/Marketing Services,Industrials,25503053648.0
+JBL,Jabil Inc.,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,25298767537.999996
+STE,STERIS plc (Ireland),NYSE,Health Technology,Medical Specialties,Health Care,25282783644.999996
+TPR,"Tapestry, Inc.",NYSE,Retail Trade,Apparel/Footwear Retail,Consumer Discretionary,25211099792.0
+IOT,Samsara Inc.,NYSE,Technology Services,Packaged Software,Technology,25192736564.999996
+GPN,Global Payments Inc.,NYSE,Technology Services,Packaged Software,Technology,25026607830.000004
+BRO,"Brown & Brown, Inc.",NYSE,Finance,Insurance Brokers/Services,Financials,24963128096.999996
+STZ,"Constellation Brands, Inc.",NYSE,Consumer Non-Durables,Beverages: Alcoholic,Consumer Staples,24928040262.999996
+CFG,"Citizens Financial Group, Inc.",NYSE,Finance,Major Banks,Financials,24837305992.0
+EIX,Edison International,NYSE,Utilities,Electric Utilities,Utilities,24768755144.999996
+INCY,Incyte Corporation,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,24535317262.0
+USFD,US Foods Holding Corp.,NYSE,Distribution Services,Food Distributors,Consumer Staples,24509213530.0
+ENTG,"Entegris, Inc.",NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,24348681419.0
+FTI,TechnipFMC plc,NYSE,Industrial Services,Oilfield Services/Equipment,Energy,24267088909.0
+COIN,"Coinbase Global, Inc.",NASDAQ,Finance,Investment Banks/Brokers,Financials,24178248480.0
+Q,"Qnity Electronics, Inc.",NYSE,Electronic Technology,Electronic Equipment/Instruments,Technology,24138237667.0
+UTHR,United Therapeutics Corporation,NASDAQ,Health Technology,Biotechnology,Health Care,24072851093.0
+AMRZ,Amrize Ltd,NYSE,Non-Energy Minerals,Construction Materials,Materials,23993625406.0
+SYM,Symbotic Inc.,NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,23804144501.0
+ALNY,"Alnylam Pharmaceuticals, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,23664089999.000004
+RL,Ralph Lauren Corporation,NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,23646399372.0
+PHM,"PulteGroup, Inc.",NYSE,Consumer Durables,Homebuilding,Consumer Discretionary,23592558069.0
+VTRS,Viatris Inc.,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,23456462356.0
+HUBB,Hubbell Inc,NYSE,Producer Manufacturing,Electrical Products,Industrials,23397994870.999996
+XPO,"XPO, Inc.",NYSE,Transportation,Trucking,Industrials,23385665722.000004
+PFG,Principal Financial Group Inc,NASDAQ,Finance,Investment Managers,Financials,23304070200.0
+SMMT,Summit Therapeutics Inc.,NASDAQ,Health Technology,Biotechnology,Health Care,23233141150.0
+LUV,Southwest Airlines Company,NYSE,Transportation,Airlines,Industrials,23123920489.0
+XYL,Xylem Inc.,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,23018313903.0
+CDW,CDW Corporation,NASDAQ,Technology Services,Information Technology Services,Technology,22963667204.0
+LVS,Las Vegas Sands Corp.,NYSE,Consumer Services,Casinos/Gaming,Consumer Discretionary,22797360865.999996
+WSM,"Williams-Sonoma, Inc.",NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,22631431905.0
+RGLD,"Royal Gold, Inc.",NASDAQ,Non-Energy Minerals,Precious Metals,Materials,22608865406.0
+FFIV,"F5, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,22540997114.0
+RF,Regions Financial Corporation,NYSE,Finance,Major Banks,Financials,22435034135.0
+THC,Tenet Healthcare Corporation,NYSE,Health Services,Hospital/Nursing Management,Health Care,22380145851.0
+CMS,CMS Energy Corporation,NYSE,Utilities,Electric Utilities,Utilities,22355233123.000004
+TROW,"T. Rowe Price Group, Inc.",NASDAQ,Finance,Investment Managers,Financials,22266959750.999996
+GH,"Guardant Health, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,22235601284.0
+U,Unity Software Inc.,NYSE,Technology Services,Packaged Software,Technology,22200312019.0
+JBHT,"J.B. Hunt Transport Services, Inc.",NASDAQ,Transportation,Trucking,Industrials,22096564640.0
+L,Loews Corporation,NYSE,Finance,Property/Casualty Insurance,Financials,22076928532.999996
+BBY,"Best Buy Co., Inc.",NYSE,Retail Trade,Electronics/Appliance Stores,Consumer Discretionary,22037885191.0
+PKG,Packaging Corporation of America,NYSE,Process Industries,Containers/Packaging,Materials,22034893331.0
+SW,Smurfit WestRock plc,NYSE,Process Industries,Containers/Packaging,Materials,21971974584.0
+RS,"Reliance, Inc.",NYSE,Non-Energy Minerals,Steel,Materials,21894832206.0
+IFF,"International Flavors & Fragrances, Inc.",NYSE,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,21463542232.0
+TSN,"Tyson Foods, Inc.",NYSE,Consumer Non-Durables,Food: Meat/Fish/Dairy,Consumer Staples,21439858316.999996
+NI,NiSource Inc,NYSE,Utilities,Gas Distributors,Utilities,21436392233.0
+PTC,PTC Inc.,NASDAQ,Technology Services,Packaged Software,Technology,21423547726.0
+WWD,"Woodward, Inc.",NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,21341182926.0
+AFRM,"Affirm Holdings, Inc.",NASDAQ,Finance,Finance/Rental/Leasing,Financials,21324028425.000004
+DOW,Dow Inc.,NYSE,Process Industries,Chemicals: Specialty,Materials,21311085230.0
+DD,"DuPont de Nemours, Inc.",NYSE,Process Industries,Chemicals: Major Diversified,Materials,21300599234.000004
+LPLA,LPL Financial Holdings Inc.,NASDAQ,Finance,Investment Banks/Brokers,Financials,21188773492.000004
+GFS,GlobalFoundries Inc.,NASDAQ,Electronic Technology,Semiconductors,Technology,21176302625.0
+AMCR,Amcor plc,NYSE,Process Industries,Containers/Packaging,Materials,20981247117.0
+MDB,"MongoDB, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,20939574308.0
+EFX,"Equifax, Inc.",NYSE,Commercial Services,Financial Publishing/Services,Industrials,20919160654.0
+NRG,"NRG Energy, Inc.",NYSE,Utilities,Electric Utilities,Utilities,20874015488.0
+EVRG,"Evergy, Inc.",NASDAQ,Utilities,Electric Utilities,Utilities,20670880789.0
+ZBH,"Zimmer Biomet Holdings, Inc.",NYSE,Health Technology,Medical Specialties,Health Care,20662739876.0
+ITT,ITT Inc.,NYSE,Producer Manufacturing,Auto Parts: OEM,Industrials,20614119839.0
+SYF,Synchrony Financial,NYSE,Finance,Finance/Rental/Leasing,Financials,20555834562.0
+LSCC,Lattice Semiconductor Corporation,NASDAQ,Electronic Technology,Semiconductors,Technology,20484766353.0
+TOST,"Toast, Inc.",NYSE,Technology Services,Packaged Software,Technology,20433768936.0
+BR,"Broadridge Financial Solutions, Inc.",NYSE,Technology Services,Information Technology Services,Technology,20429247015.000004
+APG,APi Group Corporation,NYSE,Industrial Services,Engineering & Construction,Industrials,20428408409.0
+FTV,Fortive Corporation,NYSE,Electronic Technology,Electronic Equipment/Instruments,Technology,20367811188.0
+KEY,KeyCorp,NYSE,Finance,Major Banks,Financials,20295929807.0
+EXE,Expand Energy Corporation,NASDAQ,Energy Minerals,Integrated Oil,Energy,19562085690.0
+TSCO,Tractor Supply Company,NASDAQ,Retail Trade,Specialty Stores,Consumer Discretionary,19389469184.000004
+CHTR,"Charter Communications, Inc.",NASDAQ,Consumer Services,Cable/Satellite TV,Communication,19381085232.000004
+CRDO,Credo Technology Group Holding Ltd,NASDAQ,Electronic Technology,Semiconductors,Technology,19334653393.0
+SWKS,"Skyworks Solutions, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,19185275259.0
+GEN,Gen Digital Inc.,NASDAQ,Technology Services,Packaged Software,Technology,19145018792.999996
+LNT,Alliant Energy Corporation,NASDAQ,Utilities,Electric Utilities,Utilities,19086423891.0
+SBAC,SBA Communications Corporation,NASDAQ,Finance,Real Estate Investment Trusts,Real Estate,18974566150.0
+LEN,Lennar Corporation,NYSE,Consumer Durables,Homebuilding,Consumer Discretionary,18884756502.0
+RDDT,"Reddit, Inc.",NYSE,Technology Services,Internet Software/Services,Communication,18805397995.0
+GFL,"GFL Environmental Inc. Subordinate voting shares, no par value",NYSE,Industrial Services,Environmental Services,Industrials,18739993896.53547
+NDSN,Nordson Corporation,NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,18727798954.000004
+TPG,TPG Inc.,NASDAQ,Finance,Investment Managers,Financials,18725302562.000004
+SNA,Snap-On Incorporated,NYSE,Consumer Durables,Tools & Hardware,Consumer Discretionary,18614635970.0
+CHKP,Check Point Software Technologies Ltd.,NASDAQ,Technology Services,Internet Software/Services,Communication,18556789814.0
+ASND,Ascendis Pharma A/S,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,18455211950.0
+SNX,TD SYNNEX Corporation,NYSE,Distribution Services,Electronics Distributors,Technology,18421425495.0
+FTAI,FTAI Aviation Ltd.,NASDAQ,Electronic Technology,Aerospace & Defense,Technology,18319141000.0
+PR,Permian Resources Corporation,NYSE,Energy Minerals,Integrated Oil,Energy,18166801352.0
+NVT,nVent Electric plc,NYSE,Electronic Technology,Electronic Components,Technology,18113526877.0
+J,Jacobs Solutions Inc.,NYSE,Technology Services,Data Processing Services,Technology,18054626909.0
+SSNC,"SS&C Technologies Holdings, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,18050301432.0
+RIVN,"Rivian Automotive, Inc.",NASDAQ,Consumer Durables,Motor Vehicles,Consumer Discretionary,18019367494.0
+H,Hyatt Hotels Corporation,NYSE,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,17919690367.0
+GIS,"General Mills, Inc.",NYSE,Consumer Non-Durables,Food: Major Diversified,Consumer Staples,17917364956.0
+LYB,LyondellBasell Industries NV,NYSE,Process Industries,Chemicals: Specialty,Materials,17901169590.0
+ESS,"Essex Property Trust, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,17786107299.999996
+YUMC,"Yum China Holdings, Inc.",NYSE,Consumer Services,Restaurants,Consumer Discretionary,17766007459.000004
+ROL,"Rollins, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,17764162832.0
+AS,"Amer Sports, Inc.",NYSE,Consumer Durables,Recreational Products,Consumer Discretionary,17693207585.0
+NBIX,"Neurocrine Biosciences, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,17678848590.0
+BBIO,"BridgeBio Pharma, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,17678170898.0
+HST,"Host Hotels & Resorts, Inc.",NASDAQ,Finance,Real Estate Investment Trusts,Real Estate,17677026003.0
+PFGC,Performance Food Group Company,NYSE,Transportation,Other Transportation,Industrials,17618221269.000004
+CF,"CF Industries Holdings, Inc.",NYSE,Process Industries,Chemicals: Agricultural,Materials,17599537419.0
+RGA,"Reinsurance Group of America, Incorporated",NYSE,Finance,Life/Health Insurance,Financials,17594700776.999996
+RVTY,"Revvity, Inc.",NYSE,Health Technology,Medical Specialties,Health Care,17586453065.0
+WES,"Western Midstream Partners, LP",NYSE,Industrial Services,Oil & Gas Pipelines,Energy,17491649913.000004
+BG,Bunge Limited,NYSE,Process Industries,Agricultural Commodities/Milling,Materials,17487006153.0
+WMG,Warner Music Group Corp.,NASDAQ,Commercial Services,Commercial Printing/Forms,Industrials,17458487341.999996
+BEN,"Franklin Templeton, Inc.",NYSE,Finance,Investment Managers,Financials,17450881356.000004
+BALL,Ball Corporation,NYSE,Process Industries,Containers/Packaging,Materials,17426517435.0
+CRL,"Charles River Laboratories International, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,17417520348.0
+MTSI,"MACOM Technology Solutions Holdings, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,17380864564.000004
+IEX,IDEX Corporation,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,17375995269.0
+IP,International Paper Company,NYSE,Process Industries,Pulp & Paper,Materials,17333890861.0
+GPC,Genuine Parts Company,NYSE,Distribution Services,Wholesale Distributors,Industrials,17267551804.0
+LDOS,"Leidos Holdings, Inc.",NYSE,Technology Services,Packaged Software,Technology,17160993884.0
+EXEL,"Exelixis, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,17158846045.999998
+CW,Curtiss-Wright Corporation,NYSE,Electronic Technology,Aerospace & Defense,Technology,17098019309.000002
+CHRW,"C.H. Robinson Worldwide, Inc.",NASDAQ,Transportation,Air Freight/Couriers,Industrials,17055015235.999998
+PAA,"Plains All American Pipeline, L.P.",NASDAQ,Industrial Services,Oil & Gas Pipelines,Energy,16976337999.0
+MAS,Masco Corporation,NYSE,Producer Manufacturing,Building Products,Industrials,16950187374.000002
+TYL,"Tyler Technologies, Inc.",NYSE,Technology Services,Data Processing Services,Technology,16945112184.000002
+KIM,Kimco Realty Corporation (HC),NYSE,Finance,Real Estate Investment Trusts,Real Estate,16864752295.999998
+JLL,Jones Lang LaSalle Incorporated,NYSE,Finance,Real Estate Development,Real Estate,16795829756.0
+SOFI,"SoFi Technologies, Inc.",NASDAQ,Finance,Finance/Rental/Leasing,Financials,16794054930.999998
+OVV,Ovintiv Inc. (DE),NYSE,Energy Minerals,Integrated Oil,Energy,16719016371.999998
+ULS,UL Solutions Inc.,NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,16673145285.999998
+JAZZ,Jazz Pharmaceuticals plc,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,16590300996.000002
+TLN,Talen Energy Corporation,NASDAQ,Utilities,Alternative Power Generation,Utilities,16565953364.000002
+DOCU,"DocuSign, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,16499748107.0
+JHX,James Hardie Industries plc.,NYSE,Non-Energy Minerals,Construction Materials,Materials,16466634561.999998
+EWBC,"East West Bancorp, Inc.",NASDAQ,Finance,Regional Banks,Financials,16315663341.999998
+SWK,"Stanley Black & Decker, Inc.",NYSE,Consumer Durables,Tools & Hardware,Consumer Discretionary,16294131267.000002
+RBC,RBC Bearings Incorporated,NYSE,Producer Manufacturing,Metal Fabrication,Industrials,16278644603.999998
+CSL,Carlisle Companies Incorporated,NYSE,Producer Manufacturing,Building Products,Industrials,16265251722.000002
+ALLE,Allegion plc,NYSE,Consumer Durables,Tools & Hardware,Consumer Discretionary,16220912383.0
+SMCI,"Super Micro Computer, Inc.",NASDAQ,Electronic Technology,Computer Processing Hardware,Technology,16170847494.0
+ICLR,ICON plc,NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,16138560797.0
+FSLR,"First Solar, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,16085628968.000002
+INVH,Invitation Homes Inc.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,15988288513.0
+ARMK,Aramark,NYSE,Consumer Services,Restaurants,Consumer Discretionary,15939904661.0
+LAMR,Lamar Advertising Company,NASDAQ,Finance,Real Estate Investment Trusts,Real Estate,15770347852.000002
+GKOS,Glaukos Corporation,NYSE,Health Technology,Medical Specialties,Health Care,15768270695.0
+HAS,"Hasbro, Inc.",NASDAQ,Consumer Durables,Recreational Products,Consumer Discretionary,15751325789.0
+WCC,"WESCO International, Inc.",NYSE,Distribution Services,Wholesale Distributors,Industrials,15723274032.999998
+AKAM,"Akamai Technologies, Inc.",NASDAQ,Technology Services,Data Processing Services,Technology,15695018426.000002
+DINO,HF Sinclair Corporation,NYSE,Energy Minerals,Oil Refining/Marketing,Energy,15646186955.0
+ZBRA,Zebra Technologies Corporation,NASDAQ,Electronic Technology,Computer Processing Hardware,Technology,15640096873.0
+CLH,"Clean Harbors, Inc.",NYSE,Industrial Services,Environmental Services,Industrials,15537374648.999998
+AIZ,"Assurant, Inc.",NYSE,Finance,Property/Casualty Insurance,Financials,15503653466.0
+EG,"Everest Group, Ltd.",NYSE,Finance,Property/Casualty Insurance,Financials,15420258102.0
+NTSK,"Netskope, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,15375918349.000002
+CNH,CNH Industrial N.V.,NYSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,Industrials,15343836686.0
+CRBG,Corebridge Financial Inc.,NYSE,Finance,Life/Health Insurance,Financials,15232653193.000002
+APA,APA Corporation,NASDAQ,Energy Minerals,Integrated Oil,Energy,15229892908.0
+WPC,W. P. Carey Inc. REIT,NYSE,Finance,Real Estate Investment Trusts,Real Estate,15206229876.999998
+OWL,Blue Owl Capital Inc.,NYSE,Finance,Investment Managers,Financials,15165706396.0
+CRS,Carpenter Technology Corporation,NYSE,Non-Energy Minerals,Other Metals/Minerals,Materials,15128749388.0
+TSEM,Tower Semiconductor Ltd.,NASDAQ,Electronic Technology,Semiconductors,Technology,15114876009.0
+SAIL,"SailPoint, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,14997848546.999998
+FROG,JFrog Ltd.,NASDAQ,Technology Services,Packaged Software,Technology,14967163598.999998
+SGI,Somnigroup International Inc.,NYSE,Consumer Durables,Home Furnishings,Consumer Discretionary,14959338816.0
+MANH,"Manhattan Associates, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,14930615550.0
+OHI,"Omega Healthcare Investors, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,14805508812.0
+COKE,"Coca-Cola Consolidated, Inc.",NASDAQ,Consumer Non-Durables,Beverages: Non-Alcoholic,Consumer Staples,14746654087.999998
+TRU,TransUnion,NYSE,Commercial Services,Financial Publishing/Services,Industrials,14743016298.0
+LECO,"Lincoln Electric Holdings, Inc.",NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,14731777613.0
+SOLV,Solventum Corporation,NYSE,Health Services,Medical/Nursing Services,Health Care,14714703288.000002
+KYMR,"Kymera Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,14712906578.0
+NWS,News Corporation,NASDAQ,Consumer Services,Publishing: Newspapers,Communication,14651901831.999998
+DOC,"Healthpeak Properties, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,14625456416.999998
+SJM,The J.M. Smucker Company,NYSE,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,14562496886.000002
+WY,Weyerhaeuser Company,NYSE,Finance,Real Estate Investment Trusts,Real Estate,14558151462.0
+SUI,"Sun Communities, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,14557850870.0
+MTZ,"MasTec, Inc.",NYSE,Industrial Services,Engineering & Construction,Industrials,14539268927.0
+AHR,"American Healthcare REIT, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,14505961706.0
+EQH,"Equitable Holdings, Inc.",NYSE,Finance,Life/Health Insurance,Financials,14293903254.999998
+CG,The Carlyle Group Inc.,NASDAQ,Finance,Investment Managers,Financials,14269843193.0
+DT,"Dynatrace, Inc.",NYSE,Technology Services,Packaged Software,Technology,14255384084.0
+BURL,"Burlington Stores, Inc.",NYSE,Retail Trade,Apparel/Footwear Retail,Consumer Discretionary,14163845950.0
+PNFP,"Pinnacle Financial Partners, Inc.",NYSE,Finance,Regional Banks,Financials,14132885563.0
+JBS,JBS N.V.,NYSE,Consumer Non-Durables,Food: Meat/Fish/Dairy,Consumer Staples,14127106361.0
+MKSI,MKS Inc.,NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,14120508245.0
+TXT,Textron Inc.,NYSE,Electronic Technology,Aerospace & Defense,Technology,14109324376.000002
+AVY,Avery Dennison Corporation,NYSE,Process Industries,Pulp & Paper,Materials,14078352398.0
+PAG,"Penske Automotive Group, Inc.",NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,14027971509.999998
+FICO,Fair Isaac Corporation,NYSE,Commercial Services,Financial Publishing/Services,Industrials,13971582953.0
+NLY,Annaly Capital Management Inc.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,13968810205.0
+REG,Regency Centers Corporation,NASDAQ,Finance,Real Estate Investment Trusts,Real Estate,13957793539.0
+WSE,Wise Group plc,NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,13912298755.999998
+BTSG,"BrightSpring Health Services, Inc.",NASDAQ,Health Services,Medical/Nursing Services,Health Care,13905043573.0
+RPM,RPM International Inc.,NYSE,Process Industries,Industrial Specialties,Materials,13876939820.0
+ELAN,Elanco Animal Health Incorporated,NYSE,Health Technology,Biotechnology,Health Care,13800225345.999998
+ARCC,Ares Capital Corporation,NASDAQ,Finance,Financial Conglomerates,Financials,13786702800.0
+BAX,Baxter International Inc.,NYSE,Health Technology,Medical Specialties,Health Care,13745941664.0
+MAA,"Mid-America Apartment Communities, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,13731275862.000002
+CDE,"Coeur Mining, Inc.",NYSE,Non-Energy Minerals,Precious Metals,Materials,13673068993.0
+CLX,Clorox Company (The),NYSE,Consumer Non-Durables,Household/Personal Care,Consumer Staples,13654523332.000002
+WTRG,"Essential Utilities, Inc.",NYSE,Utilities,Water Utilities,Utilities,13622908021.0
+FIS,"Fidelity National Information Services, Inc.",NYSE,Technology Services,Packaged Software,Technology,13603260265.999998
+CCK,"Crown Holdings, Inc.",NYSE,Process Industries,Containers/Packaging,Materials,13542091624.999998
+TIGO,Millicom International Cellular S.A.,NASDAQ,Communications,Wireless Telecommunications,Communication,13510492632.0
+EHC,Encompass Health Corporation,NYSE,Health Services,Medical/Nursing Services,Health Care,13470409260.000002
+W,Wayfair Inc.,NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,13465067582.0
+CSGP,"CoStar Group, Inc.",NASDAQ,Technology Services,Internet Software/Services,Communication,13450136423.0
+GNRC,Generac Holdings Inc.,NYSE,Producer Manufacturing,Electrical Products,Industrials,13423531995.0
+TOL,"Toll Brothers, Inc.",NYSE,Consumer Durables,Homebuilding,Consumer Discretionary,13412917557.0
+CPT,Camden Property Trust,NYSE,Finance,Real Estate Investment Trusts,Real Estate,13404192176.000002
+IONQ,"IonQ, Inc.",NYSE,Electronic Technology,Computer Processing Hardware,Technology,13402017316.0
+CART,Maplebear Inc.,NASDAQ,Transportation,Air Freight/Couriers,Industrials,13305710214.000002
+SUN,Sunoco LP,AMEX,Distribution Services,Wholesale Distributors,Industrials,13303364063.0
+CHYM,"Chime Financial, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,13301014263.999998
+RNR,RenaissanceRe Holdings Ltd.,NYSE,Finance,Property/Casualty Insurance,Financials,13287766320.999998
+MKC,"McCormick & Company, Incorporated",NYSE,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,13227492048.0
+CR,Crane Company,NYSE,Electronic Technology,Aerospace & Defense,Technology,13210249521.0
+NTNX,"Nutanix, Inc.",NASDAQ,Technology Services,Data Processing Services,Technology,13103433313.999998
+WSO,"Watsco, Inc.",NYSE,Producer Manufacturing,Building Products,Industrials,12999680019.0
+BSY,"Bentley Systems, Incorporated",NASDAQ,Technology Services,Information Technology Services,Technology,12938638851.000002
+CNA,CNA Financial Corporation,NYSE,Finance,Multi-Line Insurance,Financials,12938075333.0
+BJ,"BJ's Wholesale Club Holdings, Inc.",NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,12933057083.0
+BMRN,BioMarin Pharmaceutical Inc.,NASDAQ,Health Technology,Biotechnology,Health Care,12886510328.000002
+AFG,"American Financial Group, Inc.",NYSE,Finance,Property/Casualty Insurance,Financials,12863840186.0
+SEIC,SEI Investments Company,NASDAQ,Finance,Investment Managers,Financials,12838321989.0
+SITM,SiTime Corporation,NASDAQ,Electronic Technology,Semiconductors,Technology,12818290525.0
+IVZ,Invesco Ltd,NYSE,Finance,Investment Managers,Financials,12785896660.000002
+TXRH,"Texas Roadhouse, Inc.",NASDAQ,Consumer Services,Restaurants,Consumer Discretionary,12767416681.0
+PNW,Pinnacle West Capital Corporation,NYSE,Utilities,Electric Utilities,Utilities,12764910599.0
+PEN,"Penumbra, Inc.",NYSE,Health Technology,Medical Specialties,Health Care,12758437471.999998
+QXO,"QXO, Inc.",NYSE,Distribution Services,Wholesale Distributors,Industrials,12739493073.0
+GME,GameStop Corporation,NYSE,Retail Trade,Electronics/Appliance Stores,Consumer Discretionary,12713425763.0
+LII,"Lennox International, Inc.",NYSE,Producer Manufacturing,Industrial Machinery,Industrials,12593492378.999998
+DTM,"DT Midstream, Inc.",NYSE,Industrial Services,Oil & Gas Pipelines,Energy,12511155954.0
+RYAN,"Ryan Specialty Holdings, Inc.",NYSE,Finance,Insurance Brokers/Services,Financials,12511133990.0
+UNM,Unum Group,NYSE,Finance,Multi-Line Insurance,Financials,12480702296.0
+TRMB,Trimble Inc.,NASDAQ,Technology Services,Packaged Software,Technology,12470819344.0
+HII,"Huntington Ingalls Industries, Inc.",NYSE,Electronic Technology,Aerospace & Defense,Technology,12417637203.0
+TEM,"Tempus AI, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,12414407087.0
+ELS,"Equity Lifestyle Properties, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,12403947960.0
+GDDY,GoDaddy Inc.,NYSE,Technology Services,Data Processing Services,Technology,12202661048.0
+EQX,Equinox Gold Corp.,AMEX,Non-Energy Minerals,Precious Metals,Materials,12171115825.239279
+FLUT,Flutter Entertainment plc,NYSE,Consumer Services,Casinos/Gaming,Consumer Discretionary,12162293151.0
+BAH,Booz Allen Hamilton Holding Corporation,NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,12155584140.0
+JKHY,"Jack Henry & Associates, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,12151249766.0
+PCOR,"Procore Technologies, Inc.",NYSE,Technology Services,Packaged Software,Technology,12110021221.999998
+BWXT,"BWX Technologies, Inc.",NYSE,Electronic Technology,Aerospace & Defense,Technology,12005649630.000002
+AMH,American Homes 4 Rent,NYSE,Finance,Real Estate Investment Trusts,Real Estate,11983265275.0
+IT,"Gartner, Inc.",NYSE,Technology Services,Internet Software/Services,Communication,11969056119.0
+PINS,"Pinterest, Inc.",NYSE,Technology Services,Internet Software/Services,Communication,11951903571.999998
+LULU,lululemon athletica inc.,NASDAQ,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,11879120719.0
+DKS,Dick's Sporting Goods Inc,NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,11869738793.999998
+UDR,"UDR, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,11842133891.0
+DPZ,Domino's Pizza Inc,NASDAQ,Consumer Services,Restaurants,Consumer Discretionary,11768062238.999998
+FDS,FactSet Research Systems Inc.,NYSE,Commercial Services,Financial Publishing/Services,Industrials,11706546294.0
+FNF,"Fidelity National Financial, Inc.",NYSE,Finance,Specialty Insurance,Financials,11698570088.0
+GGG,Graco Inc.,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,11683327398.0
+NYT,New York Times Company (The),NYSE,Consumer Services,Publishing: Newspapers,Communication,11665094250.000002
+GL,Globe Life Inc.,NYSE,Finance,Multi-Line Insurance,Financials,11648649821.0
+COO,"The Cooper Companies, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,11610883121.000002
+MLI,"Mueller Industries, Inc.",NYSE,Producer Manufacturing,Metal Fabrication,Industrials,11600596796.0
+PAYC,"Paycom Software, Inc.",NYSE,Technology Services,Packaged Software,Technology,11558629376.0
+FN,Fabrinet,NYSE,Electronic Technology,Semiconductors,Technology,11541400486.0
+R,"Ryder System, Inc.",NYSE,Transportation,Air Freight/Couriers,Industrials,11526382318.0
+GWRE,"Guidewire Software, Inc.",NYSE,Technology Services,Information Technology Services,Technology,11493172619.0
+RRC,Range Resources Corporation,NYSE,Energy Minerals,Oil & Gas Production,Energy,11474218471.0
+CRCL,"Circle Internet Group, Inc.",NYSE,Technology Services,Packaged Software,Technology,11467924220.0
+PNR,Pentair plc.,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,11367413697.0
+EVR,Evercore Inc.,NYSE,Finance,Investment Banks/Brokers,Financials,11306126791.0
+SIRI,SiriusXM Holdings Inc.,NASDAQ,Consumer Services,Broadcasting,Communication,11305953442.0
+HALO,"Halozyme Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,11293830533.0
+ENSG,"The Ensign Group, Inc.",NASDAQ,Health Services,Medical/Nursing Services,Health Care,11284251107.0
+GRAB,Grab Holdings Limited,NASDAQ,Transportation,Air Freight/Couriers,Industrials,11263229846.0
+FIVE,"Five Below, Inc.",NASDAQ,Retail Trade,Discount Stores,Consumer Discretionary,11258037569.0
+MOH,Molina Healthcare Inc,NYSE,Health Services,Managed Health Care,Health Care,11230829846.0
+AR,Antero Resources Corporation,NYSE,Energy Minerals,Oil & Gas Production,Energy,11210463501.0
+SOLS,Solstice Advanced Materials Inc.,NASDAQ,Process Industries,Chemicals: Major Diversified,Materials,11197551173.999998
+HRL,Hormel Foods Corporation,NYSE,Consumer Non-Durables,Food: Meat/Fish/Dairy,Consumer Staples,11172716157.0
+GSAT,"Globalstar, Inc.",NASDAQ,Communications,Wireless Telecommunications,Communication,11170595989.0
+NXT,Nextpower Inc.,NASDAQ,Electronic Technology,Electronic Equipment/Instruments,Technology,11159152695.0
+LTH,"Life Time Group Holdings, Inc.",NYSE,Consumer Services,Other Consumer Services,Consumer Discretionary,11131349787.0
+S,"SentinelOne, Inc.",NYSE,Technology Services,Packaged Software,Technology,11097371716.999998
+ACM,AECOM,NYSE,Industrial Services,Engineering & Construction,Industrials,11095698369.0
+RGEN,Repligen Corporation,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,11065199191.0
+HZN,Bright Horizon Energy Corporation,NYSE,Utilities,Gas Distributors,Utilities,11063769957.0
+ALLY,Ally Financial Inc.,NYSE,Finance,Finance/Rental/Leasing,Financials,11061652286.0
+AIT,"Applied Industrial Technologies, Inc.",NYSE,Distribution Services,Wholesale Distributors,Industrials,11044686141.0
+PRAX,"Praxis Precision Medicines, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,10969027874.0
+RRX,Regal Rexnord Corporation,NYSE,Producer Manufacturing,Electrical Products,Industrials,10959238586.999998
+ALGN,"Align Technology, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,10917035100.0
+ASTS,"AST SpaceMobile, Inc.",NASDAQ,Communications,Specialty Telecommunications,Communication,10899664244.0
+FLS,Flowserve Corporation,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,10891374450.0
+ALSN,"Allison Transmission Holdings, Inc.",NYSE,Producer Manufacturing,Auto Parts: OEM,Industrials,10852357103.0
+EGP,"EastGroup Properties, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,10811392128.0
+GLPI,"Gaming and Leisure Properties, Inc.",NASDAQ,Finance,Real Estate Investment Trusts,Real Estate,10775797382.999998
+OGE,OGE Energy Corp,NYSE,Utilities,Electric Utilities,Utilities,10766288761.0
+FRO,Frontline Plc,NYSE,Transportation,Marine Shipping,Industrials,10757138184.0
+DECK,Deckers Outdoor Corporation,NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,10719776905.999998
+TGTX,"TG Therapeutics, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,10652899365.0
+MDGL,"Madrigal Pharmaceuticals, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,10542736334.0
+RIG,Transocean Ltd (Switzerland),NYSE,Industrial Services,Contract Drilling,Energy,10526623389.0
+DVA,DaVita Inc.,NYSE,Health Services,Medical/Nursing Services,Health Care,10410578906.999998
+KNX,Knight-Swift Transportation Holdings Inc.,NYSE,Transportation,Trucking,Industrials,10385172016.0
+ONON,On Holding AG,NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,10373610425.000002
+DCI,"Donaldson Company, Inc.",NYSE,Producer Manufacturing,Auto Parts: OEM,Industrials,10345577394.0
+BWA,BorgWarner Inc.,NYSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,Industrials,10285696214.0
+UHS,"Universal Health Services, Inc.",NYSE,Health Services,Hospital/Nursing Management,Health Care,10262784735.0
+TTC,Toro Company (The),NYSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,Industrials,10262456923.0
+SCI,Service Corporation International,NYSE,Consumer Services,Other Consumer Services,Consumer Discretionary,10202564619.999998
+QGEN,Qiagen N.V.,NYSE,Health Technology,Medical Specialties,Health Care,10159628991.0
+FHN,First Horizon Corporation,NYSE,Finance,Regional Banks,Financials,10128279790.0
+CUBE,CubeSmart,NYSE,Finance,Real Estate Investment Trusts,Real Estate,10059823070.0
+AGNC,AGNC Investment Corp.,NASDAQ,Finance,Real Estate Investment Trusts,Real Estate,10037588778.999998
+SF,Stifel Financial Corporation,NYSE,Finance,Investment Managers,Financials,10036175902.999998
+AVTR,"Avantor, Inc.",NYSE,Distribution Services,Medical Distributors,Health Care,10028712825.000002
+CTRE,"CareTrust REIT, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,10028046103.999998
+BXP,"BXP, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,10015619147.0
+ALB,Albemarle Corporation,NYSE,Process Industries,Chemicals: Specialty,Materials,10002515100.0
+GMED,"Globus Medical, Inc.",NYSE,Health Technology,Medical Specialties,Health Care,9975118846.0
+AM,Antero Midstream Corporation,NYSE,Industrial Services,Oil & Gas Pipelines,Energy,9947606683.0
+AMG,"Affiliated Managers Group, Inc.",NYSE,Finance,Investment Managers,Financials,9943939528.999998
+VSAT,"ViaSat, Inc.",NASDAQ,Electronic Technology,Telecommunications Equipment,Technology,9936743688.0
+SMTC,Semtech Corporation,NASDAQ,Electronic Technology,Semiconductors,Technology,9880625195.000002
+TTEK,"Tetra Tech, Inc.",NASDAQ,Industrial Services,Engineering & Construction,Industrials,9829957585.0
+SYRE,"Spyre Therapeutics, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,9824561886.0
+JEF,Jefferies Financial Group Inc.,NYSE,Finance,Investment Banks/Brokers,Financials,9816080881.0
+AA,Alcoa Corporation,NYSE,Non-Energy Minerals,Aluminum,Materials,9814400186.999998
+FRT,Federal Realty Investment Trust,NYSE,Finance,Real Estate Investment Trusts,Real Estate,9795499120.0
+RHP,"Ryman Hospitality Properties, Inc. (REIT)",NYSE,Finance,Real Estate Investment Trusts,Real Estate,9728252323.999998
+HLI,"Houlihan Lokey, Inc.",NYSE,Finance,Investment Banks/Brokers,Financials,9721404479.999998
+SARO,"StandardAero, Inc.",NYSE,Transportation,Other Transportation,Industrials,9699238959.000002
+PCTY,Paylocity Holding Corporation,NASDAQ,Technology Services,Packaged Software,Technology,9696354720.0
+WTFC,Wintrust Financial Corporation,NASDAQ,Finance,Regional Banks,Financials,9668480136.000002
+KNTK,Kinetik Holdings Inc.,NYSE,Industrial Services,Oil & Gas Pipelines,Energy,9655930006.0
+HNGE,"Hinge Health, Inc.",NYSE,Technology Services,Packaged Software,Technology,9648529474.999998
+MTCH,"Match Group, Inc.",NASDAQ,Technology Services,Internet Software/Services,Communication,9547136131.0
+PTGX,"Protagonist Therapeutics, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,9543795722.000002
+DOCN,"DigitalOcean Holdings, Inc.",NYSE,Technology Services,Packaged Software,Technology,9543581743.0
+OC,Owens Corning Inc,NYSE,Process Industries,Containers/Packaging,Materials,9493674704.999998
+FIG,FIGMA INC,NYSE,Technology Services,Packaged Software,Technology,9480723946.0
+ADC,Agree Realty Corporation,NYSE,Finance,Real Estate Investment Trusts,Real Estate,9470053979.0
+ORI,Old Republic International Corporation,NYSE,Finance,Specialty Insurance,Financials,9470021282.0
+VIRT,"Virtu Financial, Inc.",NYSE,Finance,Investment Banks/Brokers,Financials,9469066323.0
+DRS,"Leonardo DRS, Inc.",NASDAQ,Electronic Technology,Aerospace & Defense,Technology,9454383740.0
+BRX,Brixmor Property Group Inc.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,9436323669.0
+UMBF,UMB Financial Corporation,NASDAQ,Finance,Major Banks,Financials,9432560035.0
+HSIC,"Henry Schein, Inc.",NASDAQ,Distribution Services,Medical Distributors,Health Care,9368140932.000002
+HUBS,"HubSpot, Inc.",NYSE,Technology Services,Packaged Software,Technology,9307740754.0
+BRKR,Bruker Corporation,NASDAQ,Health Technology,Medical Specialties,Health Care,9296212133.0
+SNAP,Snap Inc.,NYSE,Technology Services,Packaged Software,Technology,9271716488.0
+ONTO,Onto Innovation Inc.,NYSE,Electronic Technology,Electronic Equipment/Instruments,Technology,9268593689.0
+SSB,SouthState Bank Corporation,NYSE,Finance,Major Banks,Financials,9264915525.0
+PODD,Insulet Corporation,NASDAQ,Health Technology,Medical Specialties,Health Care,9233980238.000002
+EAT,"Brinker International, Inc.",NYSE,Consumer Services,Restaurants,Consumer Discretionary,9231203181.000002
+STRL,"Sterling Infrastructure, Inc.",NASDAQ,Industrial Services,Engineering & Construction,Industrials,9197429876.0
+LEVI,Levi Strauss & Co,NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,9153422853.0
+ARW,"Arrow Electronics, Inc.",NYSE,Distribution Services,Electronics Distributors,Technology,9132203346.0
+ZETA,Zeta Global Holdings Corp.,NYSE,Technology Services,Packaged Software,Technology,9079011935.0
+ATR,"AptarGroup, Inc.",NYSE,Process Industries,Containers/Packaging,Materials,9072230632.0
+AOS,A.O. Smith Corporation,NYSE,Producer Manufacturing,Building Products,Industrials,8996085520.000002
+SAIA,"Saia, Inc.",NASDAQ,Transportation,Trucking,Industrials,8976342576.0
+AEIS,"Advanced Energy Industries, Inc.",NASDAQ,Electronic Technology,Electronic Production Equipment,Technology,8972428418.999998
+ALKS,Alkermes plc,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,8931514864.000002
+BPOP,"Popular, Inc.",NASDAQ,Finance,Regional Banks,Financials,8909363754.0
+GTLB,GitLab Inc.,NASDAQ,Technology Services,Packaged Software,Technology,8903702316.0
+WMS,"Advanced Drainage Systems, Inc.",NYSE,Producer Manufacturing,Miscellaneous Manufacturing,Industrials,8869888711.999998
+VOYA,"Voya Financial, Inc.",NYSE,Finance,Life/Health Insurance,Financials,8828377885.0
+MHK,"Mohawk Industries, Inc.",NYSE,Producer Manufacturing,Building Products,Industrials,8817683517.0
+DKNG,DraftKings Inc.,NASDAQ,Consumer Services,Movies/Entertainment,Communication,8799820877.0
+CBC,"Central Bancompany, Inc.",NASDAQ,Finance,Regional Banks,Financials,8792510417.0
+CYTK,"Cytokinetics, Incorporated",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,8738498751.0
+HL,Hecla Mining Company,NYSE,Non-Energy Minerals,Precious Metals,Materials,8733104675.0
+ALV,"Autoliv, Inc.",NYSE,Producer Manufacturing,Auto Parts: OEM,Industrials,8684727963.0
+CFR,"Cullen/Frost Bankers, Inc.",AMEX,Finance,Regional Banks,Financials,8673561482.999998
+ONB,Old National Bancorp,NASDAQ,Finance,Major Banks,Financials,8673455955.0
+PRMB,Primo Brands Corporation,NYSE,Consumer Non-Durables,Beverages: Non-Alcoholic,Consumer Staples,8659076437.0
+OSK,Oshkosh Corporation (Holding Company),NYSE,Consumer Durables,Motor Vehicles,Consumer Discretionary,8613516873.0
+NCLH,Norwegian Cruise Line Holdings Ltd.,NYSE,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,8560894139.0
+KNSA,"Kiniksa Pharmaceuticals International, plc",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,8556851290.0
+IDA,"IDACORP, Inc.",NYSE,Utilities,Electric Utilities,Utilities,8555158305.000001
+TBBB,BBB Foods Inc.,NYSE,Retail Trade,Food Retail,Consumer Staples,8518836082.999999
+QLYS,"Qualys, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,8511263748.0
+WYNN,"Wynn Resorts, Limited",NASDAQ,Consumer Services,Casinos/Gaming,Consumer Discretionary,8496400967.999999
+COMP,"Compass, Inc.",NYSE,Finance,Real Estate Development,Real Estate,8482473527.0
+CELH,"Celsius Holdings, Inc.",NASDAQ,Consumer Non-Durables,Beverages: Non-Alcoholic,Consumer Staples,8478825397.000001
+ESTC,Elastic N.V.,NYSE,Technology Services,Packaged Software,Technology,8462285914.0
+EPAM,"EPAM Systems, Inc.",NYSE,Technology Services,Information Technology Services,Technology,8445382545.0
+RAL,Ralliant Corporation,NYSE,Electronic Technology,Electronic Equipment/Instruments,Technology,8420248120.0
+CGNX,Cognex Corporation,NASDAQ,Electronic Technology,Electronic Equipment/Instruments,Technology,8417219853.000001
+RYTM,"Rhythm Pharmaceuticals, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,8399439819.0
+AXTA,Axalta Coating Systems Ltd.,NYSE,Process Industries,Industrial Specialties,Materials,8386286681.0
+RMBS,"Rambus, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,8312790682.000002
+PCVX,"Vaxcyte, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,8302834481.0
+MGM,MGM Resorts International,NYSE,Consumer Services,Casinos/Gaming,Consumer Discretionary,8291155637.0
+HQY,"HealthEquity, Inc.",NASDAQ,Finance,Investment Managers,Financials,8275082813.000002
+AMKR,"Amkor Technology, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,8254557458.0
+JXN,Jackson Financial Inc.,NYSE,Finance,Life/Health Insurance,Financials,8244185065.0
+PB,"Prosperity Bancshares, Inc.",NYSE,Finance,Regional Banks,Financials,8207270169.0
+DBX,"Dropbox, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,8150891768.0
+SANM,Sanmina Corporation,NASDAQ,Electronic Technology,Electronic Production Equipment,Technology,8125369490.0
+AAL,"American Airlines Group, Inc.",NASDAQ,Transportation,Airlines,Industrials,8123701836.000001
+CHWY,"Chewy, Inc.",NYSE,Retail Trade,Internet Retail,Consumer Discretionary,8122949342.000001
+CORT,Corcept Therapeutics Incorporated,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,8104262451.999999
+AUR,"Aurora Innovation, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,8081791103.0
+SSD,"Simpson Manufacturing Company, Inc.",NYSE,Producer Manufacturing,Building Products,Industrials,8049101582.000001
+AMRX,"Amneal Pharmaceuticals, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,8010008347.0
+TXG,"10x Genomics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,7995963790.0
+NNN,"NNN REIT, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,7963584635.0
+AXSM,"Axsome Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,7962585715.999999
+XP,XP Inc.,NASDAQ,Finance,Investment Banks/Brokers,Financials,7956870324.000001
+ESI,Element Solutions Inc.,NYSE,Process Industries,Chemicals: Major Diversified,Materials,7928266010.0
+PACS,"PACS Group, Inc.",NYSE,Health Services,Hospital/Nursing Management,Health Care,7902844504.999999
+POOL,Pool Corporation,NASDAQ,Distribution Services,Wholesale Distributors,Industrials,7846717302.0
+DAR,Darling Ingredients Inc.,NYSE,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,7824220459.0
+ANF,Abercrombie & Fitch Company,NYSE,Retail Trade,Apparel/Footwear Retail,Consumer Discretionary,7815139609.0
+IMVT,"Immunovant, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,7804000186.0
+REXR,"Rexford Industrial Realty, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,7802371420.0
+WLK,Westlake Corporation,NYSE,Process Industries,Chemicals: Specialty,Materials,7792151758.0
+KOD,Kodiak Sciences Inc,NASDAQ,Health Technology,Biotechnology,Health Care,7784032664.0
+APPF,"AppFolio, Inc.",NASDAQ,Technology Services,Information Technology Services,Technology,7763123963.0
+ZWS,Zurn Elkay Water Solutions Corporation,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,7752766521.0
+NAVN,"Navan, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,7748693037.000001
+LNC,Lincoln National Corporation,NYSE,Finance,Multi-Line Insurance,Financials,7740697890.0
+VCTR,"Victory Capital Holdings, Inc. Class A Common Stock",NASDAQ,Finance,Investment Managers,Financials,7725491047.0
+IESC,"IES Holdings, Inc.",NASDAQ,Industrial Services,Engineering & Construction,Industrials,7723756880.000001
+FCFS,"FirstCash Holdings, Inc.",NASDAQ,Finance,Finance/Rental/Leasing,Financials,7719352395.0
+AWI,Armstrong World Industries Inc,NYSE,Producer Manufacturing,Miscellaneous Manufacturing,Industrials,7717517073.0
+FR,"First Industrial Realty Trust, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,7713471614.0
+APTV,Aptiv PLC,NYSE,Producer Manufacturing,Electrical Products,Industrials,7688294506.000001
+BMNR,"BitMine Immersion Technologies, Inc.",NYSE,Finance,Financial Conglomerates,Financials,7686553919.000001
+VFC,V.F. Corporation,NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,7660215914.999999
+G,Genpact Limited,NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,7643946246.000001
+COLB,"Columbia Banking System, Inc.",NASDAQ,Finance,Regional Banks,Financials,7642940454.999999
+VIAV,Viavi Solutions Inc.,NASDAQ,Technology Services,Information Technology Services,Technology,7611289775.0
+DUOL,"Duolingo, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,7609812051.000001
+SFD,"Smithfield Foods, Inc.",NASDAQ,Consumer Non-Durables,Food: Meat/Fish/Dairy,Consumer Staples,7600355367.0
+MOD,"Modexus Solutions, Inc.",NYSE,Producer Manufacturing,Industrial Machinery,Industrials,7585348412.000001
+CGON,"CG Oncology, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,7576030455.000001
+GAP,"Gap, Inc. (The)",NYSE,Retail Trade,Apparel/Footwear Retail,Consumer Discretionary,7568095470.0
+TKR,Timken Company (The),NYSE,Producer Manufacturing,Industrial Machinery,Industrials,7531216811.999999
+CNM,"Core & Main, Inc.",NYSE,Distribution Services,Wholesale Distributors,Industrials,7525180898.0
+PBF,PBF Energy Inc.,NYSE,Energy Minerals,Oil Refining/Marketing,Energy,7514879084.0
+TWST,Twist Bioscience Corporation,NASDAQ,Health Technology,Biotechnology,Health Care,7505110945.000001
+TTAN,"ServiceTitan, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,7499380237.000001
+AXS,Axis Capital Holdings Limited,NYSE,Finance,Multi-Line Insurance,Financials,7470788811.999999
+BLCO,Bausch + Lomb Corporation,NYSE,Health Technology,Medical Specialties,Health Care,7428795707.999999
+YOU,"Clear Secure, Inc.",NYSE,Technology Services,Packaged Software,Technology,7415704783.0
+SLAB,"Silicon Laboratories, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,7412638788.000001
+AGCO,AGCO Corporation,NYSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,Industrials,7376360686.000001
+CVLT,"Commvault Systems, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,7374903254.0
+CROX,"Crocs, Inc.",NASDAQ,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,7365846596.0
+ARWR,"Arrowhead Pharmaceuticals, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,7351135803.0
+LINE,"Lineage, Inc.",NASDAQ,Finance,Real Estate Investment Trusts,Real Estate,7326730827.0
+TAP,Molson Coors Beverage Company,NYSE,Consumer Non-Durables,Beverages: Alcoholic,Consumer Staples,7320755141.0
+SPXC,"SPX Technologies, Inc.",NYSE,Producer Manufacturing,Building Products,Industrials,7315395146.0
+ELF,"e.l.f. Beauty, Inc.",NYSE,Consumer Non-Durables,Household/Personal Care,Consumer Staples,7313605333.0
+VLY,Valley National Bancorp,NASDAQ,Finance,Major Banks,Financials,7262405540.0
+TRNO,Terreno Realty Corporation,NYSE,Finance,Real Estate Investment Trusts,Real Estate,7259058650.0
+LW,"Lamb Weston Holdings, Inc.",NYSE,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,7245874231.0
+UGI,UGI Corporation,NYSE,Distribution Services,Wholesale Distributors,Industrials,7243426676.000001
+CBSH,"Commerce Bancshares, Inc.",NASDAQ,Finance,Regional Banks,Financials,7239986661.999999
+PPC,Pilgrim's Pride Corporation,NASDAQ,Process Industries,Agricultural Commodities/Milling,Materials,7200507272.0
+MSA,MSA Safety Incorporated,NYSE,Electronic Technology,Electronic Equipment/Instruments,Technology,7194674901.000001
+STAG,"Stag Industrial, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,7184547628.0
+ORKA,"Oruka Therapeutics, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,7127451267.000001
+KEX,Kirby Corporation,NYSE,Transportation,Marine Shipping,Industrials,7121920349.0
+SAIC,Science Applications International Corporation,NASDAQ,Technology Services,Information Technology Services,Technology,7120714760.0
+FSS,Federal Signal Corporation,NYSE,Consumer Durables,Motor Vehicles,Consumer Discretionary,7115739782.0
+MIRM,"Mirum Pharmaceuticals, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,7109867591.999999
+WAL,Western Alliance Bancorporation,NYSE,Finance,Regional Banks,Financials,7109060081.0
+HUT,Hut 8 Corp.,NASDAQ,Technology Services,Data Processing Services,Technology,7097820571.0
+CDP,COPT Defense Properties,NYSE,Finance,Real Estate Investment Trusts,Real Estate,7084409444.0
+TTD,"The Trade Desk, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,7079135196.999999
+MP,MP Materials Corp.,NYSE,Non-Energy Minerals,Other Metals/Minerals,Materials,7070107855.000001
+KMX,CarMax Inc,NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,7040363161.999999
+OSCR,"Oscar Health, Inc.",NYSE,Health Services,Managed Health Care,Health Care,7025418606.000001
+HR,Healthcare Realty Trust Incorporated,NYSE,Finance,Real Estate Investment Trusts,Real Estate,7021317801.0
+NFG,National Fuel Gas Company,NYSE,Energy Minerals,Integrated Oil,Energy,7000012243.000001
+CAVA,"CAVA Group, Inc.",NYSE,Consumer Services,Restaurants,Consumer Discretionary,6997755210.0
+EMN,Eastman Chemical Company,NYSE,Process Industries,Chemicals: Specialty,Materials,6996652224.0
+RIOT,"Riot Platforms, Inc.",NASDAQ,Technology Services,Information Technology Services,Technology,6989676859.000001
+CPB,The Campbell's Company,NASDAQ,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,6975708986.999999
+ETSY,"Etsy, Inc.",NYSE,Retail Trade,Internet Retail,Consumer Discretionary,6963710816.999999
+COGT,"Cogent Biosciences, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,6958038180.0
+SM,SM Energy Company,NYSE,Energy Minerals,Integrated Oil,Energy,6956571440.0
+MAC,Macerich Company (The),NYSE,Finance,Real Estate Investment Trusts,Real Estate,6947204987.0
+EXLS,"ExlService Holdings, Inc.",NASDAQ,Technology Services,Data Processing Services,Technology,6931757955.0
+BOX,"Box, Inc.",NYSE,Technology Services,Information Technology Services,Technology,6928642951.999999
+CAG,"ConAgra Brands, Inc.",NYSE,Consumer Non-Durables,Food: Major Diversified,Consumer Staples,6927241402.999999
+TEX,Terex Corporation,NYSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,Industrials,6909228231.000001
+ARE,"Alexandria Real Estate Equities, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,6900244550.0
+TTMI,"TTM Technologies, Inc.",NASDAQ,Electronic Technology,Electronic Components,Technology,6894720725.999999
+VFS,VinFast Auto Ltd.,NASDAQ,Consumer Durables,Motor Vehicles,Consumer Discretionary,6854840309.999999
+MOS,Mosaic Company (The),NYSE,Process Industries,Chemicals: Agricultural,Materials,6806317227.0
+CMC,Commercial Metals Company,NYSE,Non-Energy Minerals,Steel,Materials,6793557283.0
+CHRD,Chord Energy Corporation,NASDAQ,Energy Minerals,Integrated Oil,Energy,6785643426.0
+CLF,Cleveland-Cliffs Inc.,NYSE,Non-Energy Minerals,Steel,Materials,6784255380.999999
+LOAR,Loar Holdings Inc.,NYSE,Electronic Technology,Aerospace & Defense,Technology,6779442310.000001
+MSM,"MSC Industrial Direct Company, Inc.",NYSE,Distribution Services,Wholesale Distributors,Industrials,6775047616.0
+GXO,"GXO Logistics, Inc.",NYSE,Transportation,Air Freight/Couriers,Industrials,6747841822.0
+CWEN,"Clearway Energy, Inc.",NYSE,Utilities,Alternative Power Generation,Utilities,6720698910.0
+ADT,ADT Inc.,NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,6719736784.999999
+Z,"Zillow Group, Inc.",NASDAQ,Technology Services,Internet Software/Services,Communication,6706890191.0
+FLR,Fluor Corporation,NYSE,Industrial Services,Engineering & Construction,Industrials,6704036968.999999
+ERAS,"Erasca, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,6703267773.0
+TFX,Teleflex Incorporated,NYSE,Health Technology,Medical Specialties,Health Care,6700373786.0
+LNTH,"Lantheus Holdings, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,6687948629.000001
+KVYO,"Klaviyo, Inc. Series A",NYSE,Technology Services,Packaged Software,Technology,6678762845.000001
+FPS,"Forgent Power Solutions, Inc.",NYSE,Producer Manufacturing,Electrical Products,Industrials,6666992675.999999
+SRRK,Scholar Rock Holding Corporation,NASDAQ,Health Technology,Biotechnology,Health Care,6655344207.0
+XMTR,"Xometry, Inc.",NASDAQ,Technology Services,Information Technology Services,Technology,6611067947.0
+VNO,Vornado Realty Trust,NYSE,Finance,Real Estate Investment Trusts,Real Estate,6601337934.0
+CHDN,"Churchill Downs, Incorporated",NASDAQ,Consumer Services,Movies/Entertainment,Communication,6540883190.000001
+TXNM,"TXNM Energy, Inc.",NYSE,Utilities,Electric Utilities,Utilities,6530457206.000001
+SUPN,"Supernus, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,6507995741.999999
+VICR,Vicor Corporation,NASDAQ,Electronic Technology,Electronic Components,Technology,6495415380.000001
+JBTM,JBT Marel Corporation,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,6484847223.000001
+AAON,"AAON, Inc.",NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,6468361215.000001
+FTDR,"Frontdoor, Inc.",NASDAQ,Consumer Durables,Homebuilding,Consumer Discretionary,6458756258.999999
+LB,LandBridge Corporation,NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,6456736890.0
+SWX,"Southwest Gas Holdings, Inc.",NYSE,Utilities,Gas Distributors,Utilities,6436017884.999999
+NXST,"Nexstar Media Group, Inc.",NASDAQ,Consumer Services,Broadcasting,Communication,6433889544.0
+IBP,"Installed Building Products, Inc.",NYSE,Industrial Services,Engineering & Construction,Industrials,6424285445.000001
+MWH,"SOLV Energy, Inc.",NASDAQ,Industrial Services,Engineering & Construction,Industrials,6397413522.0
+EPRT,"Essential Properties Realty Trust, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,6377846830.000001
+NOV,NOV Inc.,NYSE,Industrial Services,Oilfield Services/Equipment,Energy,6367313686.0
+BLDR,"Builders FirstSource, Inc.",NYSE,Retail Trade,Home Improvement Chains,Consumer Discretionary,6361685714.999999
+LYFT,"Lyft, Inc.",NASDAQ,Transportation,Other Transportation,Industrials,6359994208.0
+OMF,"OneMain Holdings, Inc.",NYSE,Finance,Finance/Rental/Leasing,Financials,6353764564.0
+WEX,WEX Inc.,NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,6345718908.999999
+AVT,"Avnet, Inc.",NASDAQ,Distribution Services,Electronics Distributors,Technology,6330442988.0
+CWST,"Casella Waste Systems, Inc.",NASDAQ,Industrial Services,Environmental Services,Industrials,6322388867.0
+FAF,First American Corporation (New),NYSE,Finance,Specialty Insurance,Financials,6309779828.0
+AMTM,"Amentum Holdings, Inc.",NYSE,Electronic Technology,Aerospace & Defense,Technology,6292020647.000001
+GLBE,Global-E Online Ltd.,NASDAQ,Retail Trade,Internet Retail,Consumer Discretionary,6278621291.000001
+FORM,"FormFactor, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,6258920760.0
+RNG,"RingCentral, Inc.",NYSE,Technology Services,Packaged Software,Technology,6251754919.0
+NE,Noble Corporation plc A,NYSE,Industrial Services,Contract Drilling,Energy,6241180546.999999
+RYN,Rayonier Inc. REIT,NYSE,Finance,Real Estate Investment Trusts,Real Estate,6224804251.0
+HESM,Hess Midstream LP,NYSE,Energy Minerals,Integrated Oil,Energy,6205968740.0
+INGM,Ingram Micro Holding Corporation,NYSE,Technology Services,Information Technology Services,Technology,6198104521.999999
+PSN,Parsons Corporation,NYSE,Technology Services,Information Technology Services,Technology,6183522960.0
+BROS,Dutch Bros Inc.,NYSE,Consumer Services,Restaurants,Consumer Discretionary,6177096420.0
+POWL,"Powell Industries, Inc.",NASDAQ,Producer Manufacturing,Electrical Products,Industrials,6156013423.0
+IREN,IREN Limited,NASDAQ,Technology Services,Data Processing Services,Technology,6144694420.0
+MTDR,Matador Resources Company,NYSE,Energy Minerals,Integrated Oil,Energy,6127989737.0
+CPA,"Copa Holdings, S.A.",NYSE,Transportation,Airlines,Industrials,6119239861.0
+RLI,RLI Corp.,NYSE,Finance,Multi-Line Insurance,Financials,6113022608.0
+MGY,Magnolia Oil & Gas Corporation,NYSE,Energy Minerals,Oil & Gas Production,Energy,6109174589.000001
+SIGI,"Selective Insurance Group, Inc.",NASDAQ,Finance,Property/Casualty Insurance,Financials,6106700005.0
+VNT,Vontier Corporation,NYSE,Transportation,Other Transportation,Industrials,6078256200.0
+VSXY,Victorias Secret & Co.,NYSE,Retail Trade,Apparel/Footwear Retail,Consumer Discretionary,6063567700.0
+MATX,"Matson, Inc.",NYSE,Transportation,Marine Shipping,Industrials,6057654293.999999
+URBN,"Urban Outfitters, Inc.",NASDAQ,Retail Trade,Apparel/Footwear Retail,Consumer Discretionary,6018545478.0
+UBSI,"United Bankshares, Inc.",NASDAQ,Finance,Regional Banks,Financials,6016529614.0
+AUGO,Aura Minerals Inc.,NASDAQ,Non-Energy Minerals,Other Metals/Minerals,Materials,6000652370.0
+ACT,"Enact Holdings, Inc.",NASDAQ,Finance,Multi-Line Insurance,Financials,5986693323.000001
+CZR,"Caesars Entertainment, Inc.",NASDAQ,Consumer Services,Casinos/Gaming,Consumer Discretionary,5985815099.0
+HRB,"H&R Block, Inc.",NYSE,Consumer Services,Other Consumer Services,Consumer Discretionary,5965826025.0
+SGHC,Super Group (SGHC) Limited,NYSE,Consumer Services,Casinos/Gaming,Consumer Discretionary,5949811781.0
+GTES,Gates Industrial Corporation Ltd.,NYSE,Producer Manufacturing,Electrical Products,Industrials,5944422044.0
+FIGR,"Figure Technology Solutions, Inc.",NASDAQ,Finance,Finance/Rental/Leasing,Financials,5940681554.0
+HXL,Hexcel Corporation,NYSE,Electronic Technology,Aerospace & Defense,Technology,5927460531.999999
+BIRK,Birkenstock Holding plc,NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,5920106345.000001
+MIDD,The Middleby Corporation,NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,5906995667.000001
+FBIN,"Fortune Brands Innovations, Inc.",NYSE,Producer Manufacturing,Building Products,Industrials,5866914469.999999
+TENB,"Tenable Holdings, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,5863922721.0
+MKTX,"MarketAxess Holdings, Inc.",NASDAQ,Finance,Investment Banks/Brokers,Financials,5836231407.0
+ACI,"Albertsons Companies, Inc.",NYSE,Retail Trade,Food Retail,Consumer Staples,5833982230.0
+SEI,"Solaris Energy Infrastructure, Inc.",NYSE,Industrial Services,Oilfield Services/Equipment,Energy,5831776015.999999
+FCN,"FTI Consulting, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,5829943162.0
+HAE,Haemonetics Corporation,NYSE,Health Technology,Medical Specialties,Health Care,5816961420.0
+KTOS,"Kratos Defense & Security Solutions, Inc.",NASDAQ,Electronic Technology,Aerospace & Defense,Technology,5815768726.000001
+ZGN,Ermenegildo Zegna N.V.,NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,5811267639.0
+RUSHA,"Rush Enterprises, Inc.",NASDAQ,Retail Trade,Specialty Stores,Consumer Discretionary,5801922749.0
+SBRA,"Sabra Health Care REIT, Inc.",NASDAQ,Finance,Real Estate Investment Trusts,Real Estate,5799826483.0
+AN,"AutoNation, Inc.",NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,5796379161.0
+STEP,StepStone Group Inc.,NASDAQ,Finance,Investment Managers,Financials,5777966222.0
+ESNT,Essent Group Ltd.,NYSE,Finance,Specialty Insurance,Financials,5753368942.0
+OUT,OUTFRONT Media Inc.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,5741291751.000001
+VRNS,"Varonis Systems, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,5739562609.999999
+WH,"Wyndham Hotels & Resorts, Inc.",NYSE,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,5727816039.000001
+IBRX,"ImmunityBio, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,5723384926.0
+RDNT,"RadNet, Inc.",NASDAQ,Health Services,Medical/Nursing Services,Health Care,5719056682.000001
+ALGM,"Allegro MicroSystems, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,5717579564.0
+GVA,Granite Construction Incorporated,NYSE,Industrial Services,Engineering & Construction,Industrials,5717079826.0
+ST,Sensata Technologies Holding plc,NYSE,Electronic Technology,Electronic Equipment/Instruments,Technology,5711869152.0
+EXP,Eagle Materials Inc,NYSE,Non-Energy Minerals,Construction Materials,Materials,5706436258.0
+MANE,"Veradermics, Incorporated",NYSE,Health Technology,Pharmaceuticals: Major,Health Care,5695544726.999999
+FNB,F.N.B. Corporation,NYSE,Finance,Major Banks,Financials,5694149819.999999
+GBCI,"Glacier Bancorp, Inc.",NYSE,Finance,Regional Banks,Financials,5690764185.0
+PECO,"Phillips Edison & Company, Inc.",NASDAQ,Finance,Real Estate Investment Trusts,Real Estate,5687940022.0
+PI,"Impinj, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,5687420871.0
+NJR,NewJersey Resources Corporation,NYSE,Utilities,Gas Distributors,Utilities,5681081403.0
+ORA,"Ormat Technologies, Inc.",NYSE,Utilities,Electric Utilities,Utilities,5677956085.0
+WFRD,Weatherford International Corp,NASDAQ,Energy Minerals,Oil & Gas Production,Energy,5671524542.0
+LPX,Louisiana-Pacific Corporation,NYSE,Non-Energy Minerals,Forest Products,Materials,5641025274.999999
+CON,"Concentra Group Holdings Parent, Inc.",NYSE,Health Services,Medical/Nursing Services,Health Care,5627508604.0
+DY,"Dycom Industries, Inc.",NYSE,Industrial Services,Engineering & Construction,Industrials,5611775700.0
+POR,Portland General Electric Co,NYSE,Utilities,Electric Utilities,Utilities,5607326924.0
+CRUS,"Cirrus Logic, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,5584050773.0
+OLLI,"Ollie's Bargain Outlet Holdings, Inc.",NASDAQ,Retail Trade,Department Stores,Consumer Discretionary,5574321090.000001
+LQDA,Liquidia Corporation,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,5537041133.0
+HOMB,"Home BancShares, Inc.",NYSE,Finance,Regional Banks,Financials,5533671564.0
+INGR,Ingredion Incorporated,NYSE,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,5533002331.0
+WULF,TeraWulf Inc.,NASDAQ,Technology Services,Data Processing Services,Technology,5531783185.0
+CHH,"Choice Hotels International, Inc.",NYSE,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,5531522383.0
+MAIN,Main Street Capital Corporation,NYSE,Finance,Financial Conglomerates,Financials,5488149323.0
+LFST,"LifeStance Health Group, Inc.",NASDAQ,Health Services,Medical/Nursing Services,Health Care,5486151979.999999
+REYN,Reynolds Consumer Products Inc.,NASDAQ,Consumer Non-Durables,Household/Personal Care,Consumer Staples,5482854340.0
+TVTX,"Travere Therapeutics, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,5463873400.0
+CTVA,"Corteva, Inc.",NYSE,Process Industries,Agricultural Commodities/Milling,Materials,5452028945.0
+PATH,"UiPath, Inc.",NYSE,Technology Services,Packaged Software,Technology,5440865197.0
+SXT,Sensient Technologies Corporation,NYSE,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,5418109258.0
+TREX,"Trex Company, Inc.",NYSE,Non-Energy Minerals,Forest Products,Materials,5417578696.0
+VSEC,VSE Corporation,NASDAQ,Industrial Services,Engineering & Construction,Industrials,5417491482.0
+WAY,Waystar Holding Corp.,NASDAQ,Technology Services,Packaged Software,Technology,5413901268.0
+INSW,"International Seaways, Inc.",NYSE,Transportation,Marine Shipping,Industrials,5412235754.0
+CAKE,The Cheesecake Factory Incorporated,NASDAQ,Consumer Services,Restaurants,Consumer Discretionary,5410808166.0
+KLAR,Klarna Group plc,NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,5408579358.0
+LIVN,LivaNova PLC,NASDAQ,Health Technology,Medical Specialties,Health Care,5404015706.999999
+BYD,Boyd Gaming Corporation,NYSE,Consumer Services,Casinos/Gaming,Consumer Discretionary,5399620827.0
+HGTY,"Hagerty, Inc.",NYSE,Finance,Property/Casualty Insurance,Financials,5396126027.999999
+OGS,"ONE Gas, Inc.",NYSE,Utilities,Gas Distributors,Utilities,5393143750.0
+LSTR,"Landstar System, Inc.",NASDAQ,Transportation,Trucking,Industrials,5366126624.999999
+BRZE,"Braze, Inc.",NASDAQ,Technology Services,Internet Software/Services,Communication,5344767907.000001
+PLXS,Plexus Corp.,NASDAQ,Electronic Technology,Electronic Production Equipment,Technology,5337478483.0
+BILL,"BILL Holdings, Inc.",NYSE,Technology Services,Packaged Software,Technology,5334097950.000001
+OBDC,Blue Owl Capital Corporation,NYSE,Finance,Financial Conglomerates,Financials,5331522790.0
+SKY,"Champion Homes, Inc.",NYSE,Consumer Durables,Homebuilding,Consumer Discretionary,5322451698.0
+MTG,MGIC Investment Corporation,NYSE,Finance,Property/Casualty Insurance,Financials,5301998230.000001
+EWTX,"Edgewise Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,5294586592.0
+AVAV,"AeroVironment, Inc.",NASDAQ,Electronic Technology,Aerospace & Defense,Technology,5288402084.0
+MRCY,Mercury Systems Inc,NASDAQ,Electronic Technology,Aerospace & Defense,Technology,5283782545.0
+M,Macy's Inc,NYSE,Retail Trade,Department Stores,Consumer Discretionary,5281348537.0
+ESAB,ESAB Corporation,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,5266326285.0
+BGC,"BGC Group, Inc.",NASDAQ,Finance,Investment Banks/Brokers,Financials,5256308729.0
+BCO,Brinks Company (The),NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,5251454166.0
+PTCT,"PTC Therapeutics, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,5244909860.0
+BEPC,Brookfield Renewable Corporation,NYSE,Utilities,Electric Utilities,Utilities,5237030002.000001
+DOCS,"Doximity, Inc.",NYSE,Technology Services,Packaged Software,Technology,5224150123.000001
+CE,Celanese Corporation,NYSE,Process Industries,Chemicals: Specialty,Materials,5212158119.0
+SITE,"SiteOne Landscape Supply, Inc.",NYSE,Distribution Services,Wholesale Distributors,Industrials,5201711770.0
+ASB,Associated Banc-Corp,NYSE,Finance,Major Banks,Financials,5196047212.999999
+NIQ,NIQ Global Intelligence plc,NYSE,Technology Services,Packaged Software,Technology,5194881886.0
+RELY,"Remitly Global, Inc.",NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,5172683543.0
+TPC,Tutor Perini Corporation,NYSE,Industrial Services,Engineering & Construction,Industrials,5163338883.0
+ALH,Alliance Laundry Holdings Inc.,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,5150920786.0
+DLB,Dolby Laboratories,NYSE,Technology Services,Packaged Software,Technology,5125728175.000001
+SNDR,"Schneider National, Inc.",NYSE,Transportation,Trucking,Industrials,5122671192.0
+CAR,"Avis Budget Group, Inc.",NASDAQ,Finance,Finance/Rental/Leasing,Financials,5121864553.999999
+ABCB,Ameris Bancorp,NYSE,Finance,Regional Banks,Financials,5119015247.000001
+PAGP,"Plains GP Holdings, L.P.",NASDAQ,Industrial Services,Oil & Gas Pipelines,Energy,5114974403.999999
+HRI,Herc Holdings Inc.,NYSE,Finance,Finance/Rental/Leasing,Financials,5108856326.0
+SEZL,Sezzle Inc.,NASDAQ,Technology Services,Packaged Software,Technology,5096901618.000001
+CNO,"CNO Financial Group, Inc.",NYSE,Finance,Multi-Line Insurance,Financials,5086332259.0
+CNX,CNX Resources Corporation,NYSE,Energy Minerals,Oil & Gas Production,Energy,5081570885.0
+CAI,"Caris Life Sciences, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,5078952964.0
+PRM,Perimeter Group Inc.,NYSE,Process Industries,Chemicals: Major Diversified,Materials,5076841098.0
+OZK,Bank OZK,NASDAQ,Finance,Regional Banks,Financials,5063113552.0
+IONS,"Ionis Pharmaceuticals, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,5054643537.0
+WHD,"Cactus, Inc. Class A Common Stock",NYSE,Industrial Services,Oilfield Services/Equipment,Energy,5045649600.999999
+SPHR,Sphere Entertainment Co.,NYSE,Consumer Services,Media Conglomerates,Consumer Discretionary,5030419338.0
+ADPT,Adaptive Biotechnologies Corporation,NASDAQ,Health Technology,Biotechnology,Health Care,5019796309.000001
+AROC,"Archrock, Inc.",NYSE,Industrial Services,Oilfield Services/Equipment,Energy,5008111565.0
+SSRM,SSR Mining Inc.,NASDAQ,Non-Energy Minerals,Precious Metals,Materials,5007061440.0
+SR,Spire Inc.,NYSE,Utilities,Gas Distributors,Utilities,4995466490.0
+BLLN,"BillionToOne, Inc.",NASDAQ,Health Services,Medical/Nursing Services,Health Care,4993426924.000001
+VVV,Valvoline Inc.,NYSE,Consumer Services,Other Consumer Services,Consumer Discretionary,4987495959.0
+FND,"Floor & Decor Holdings, Inc.",NYSE,Retail Trade,Home Improvement Chains,Consumer Discretionary,4985522318.999999
+AUB,Atlantic Union Bankshares Corporation,NYSE,Finance,Regional Banks,Financials,4983873772.0
+LEA,Lear Corporation,NYSE,Producer Manufacturing,Auto Parts: OEM,Industrials,4981611254.0
+HASI,"HA Sustainable Infrastructure Capital, Inc.",NYSE,Finance,Investment Managers,Financials,4971501883.0
+KRG,Kite Realty Group Trust,NYSE,Finance,Real Estate Investment Trusts,Real Estate,4965005336.999999
+MMSI,"Merit Medical Systems, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,4959767176.000001
+TNL,Travel Leisure Co.,NYSE,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,4937268991.0
+NSIT,"Insight Enterprises, Inc.",NASDAQ,Technology Services,Information Technology Services,Technology,4912183608.0
+DFTX,"Definium Therapeutics, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,4902386784.000001
+ENS,EnerSys,NYSE,Producer Manufacturing,Electrical Products,Industrials,4882143707.0
+HLNE,Hamilton Lane Incorporated,NASDAQ,Finance,Investment Managers,Financials,4879705569.0
+RXO,"RXO, Inc.",NYSE,Technology Services,Packaged Software,Technology,4872654612.999999
+DNTH,"Dianthus Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,4862602405.999999
+CUZ,Cousins Properties Incorporated,NYSE,Finance,Real Estate Investment Trusts,Real Estate,4860657218.0
+GRAL,"GRAIL, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,4859511790.0
+LKQ,LKQ Corporation,NASDAQ,Consumer Durables,Automotive Aftermarket,Consumer Discretionary,4856138834.000001
+IRDM,Iridium Communications Inc,NASDAQ,Communications,Specialty Telecommunications,Communication,4853565733.999999
+GFF,Griffon Corporation,NYSE,Producer Manufacturing,Building Products,Industrials,4813943092.999999
+DOX,Amdocs Limited,NASDAQ,Technology Services,Information Technology Services,Technology,4811650743.000001
+MMYT,MakeMyTrip Limited,NASDAQ,Technology Services,Internet Software/Services,Communication,4807338169.0
+RRR,"Red Rock Resorts, Inc.",NASDAQ,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,4799154050.0
+ACIW,"ACI Worldwide, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,4797314775.0
+VSNT,"Versant Media Group, Inc.",NASDAQ,Consumer Services,Cable/Satellite TV,Communication,4796921527.000001
+MTN,"Vail Resorts, Inc.",NYSE,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,4795081381.000001
+PEGA,Pegasystems Inc.,NASDAQ,Technology Services,Information Technology Services,Technology,4787158653.000001
+BC,Brunswick Corporation,NYSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,Industrials,4785092052.0
+KGS,"Kodiak Gas Services, Inc.",NYSE,Industrial Services,Oilfield Services/Equipment,Energy,4780961920.0
+SHC,Sotera Health Company,NASDAQ,Health Technology,Medical Specialties,Health Care,4767178686.0
+KBR,"KBR, Inc.",NYSE,Technology Services,Information Technology Services,Technology,4766919571.000001
+SON,Sonoco Products Company,NYSE,Process Industries,Containers/Packaging,Materials,4760866667.0
+APLE,"Apple Hospitality REIT, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,4752745756.0
+SFM,"Sprouts Farmers Market, Inc.",NASDAQ,Retail Trade,Food Retail,Consumer Staples,4748136032.999999
+AX,"Axos Financial, Inc.",NYSE,Finance,Major Banks,Financials,4733935938.0
+OPCH,"Option Care Health, Inc.",NASDAQ,Health Services,Medical/Nursing Services,Health Care,4724682608.000001
+TNGX,"Tango Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,4722715296.000001
+MIR,"Mirion Technologies, Inc.",NYSE,Electronic Technology,Aerospace & Defense,Technology,4718358559.999999
+BMI,"Badger Meter, Inc.",NYSE,Producer Manufacturing,Industrial Machinery,Industrials,4713002586.0
+NOVT,Novanta Inc.,NASDAQ,Electronic Technology,Electronic Equipment/Instruments,Technology,4709389033.000001
+EPR,EPR Properties,NYSE,Finance,Real Estate Investment Trusts,Real Estate,4709199270.0
+CHEF,"The Chefs' Warehouse, Inc.",NASDAQ,Distribution Services,Food Distributors,Consumer Staples,4704858323.000001
+RITM,Rithm Capital Corp.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,4696202637.0
+EBC,"Eastern Bankshares, Inc.",NASDAQ,Finance,Regional Banks,Financials,4693203088.0
+RDN,Radian Group Inc.,NYSE,Finance,Specialty Insurance,Financials,4688301034.0
+FHI,"Federated Hermes, Inc.",NYSE,Finance,Investment Managers,Financials,4662807753.000001
+CAMT,Camtek Ltd.,NASDAQ,Electronic Technology,Electronic Components,Technology,4635610899.0
+GPGI,"GPGI, Inc.",NYSE,Producer Manufacturing,Industrial Machinery,Industrials,4629733683.999999
+HHH,Howard Hughes Holdings Inc.,NYSE,Finance,Real Estate Development,Real Estate,4629184680.0
+ATMU,Atmus Filtration Technologies Inc.,NYSE,Producer Manufacturing,Auto Parts: OEM,Industrials,4613229392.999999
+LAUR,"Laureate Education, Inc.",NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,4585496180.0
+SYNA,Synaptics Incorporated,NASDAQ,Electronic Technology,Semiconductors,Technology,4578711425.999999
+ITRI,"Itron, Inc.",NASDAQ,Electronic Technology,Electronic Equipment/Instruments,Technology,4577712976.0
+CCC,CCC Intelligent Solutions Holdings Inc.,NASDAQ,Technology Services,Packaged Software,Technology,4554042788.999999
+HWC,Hancock Whitney Corporation,NASDAQ,Finance,Regional Banks,Financials,4549743046.999999
+MUR,Murphy Oil Corporation,NYSE,Energy Minerals,Oil & Gas Production,Energy,4533711096.0
+GEO,Geo Group Inc (The) REIT,NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,4533659790.0
+BWIN,"The Baldwin Insurance Group, Inc.",NASDAQ,Finance,Insurance Brokers/Services,Financials,4529853076.000001
+EQPT,EquipmentShare.com Inc,NASDAQ,Technology Services,Internet Software/Services,Communication,4521707574.0
+ECG,"Everus Construction Group, Inc.",NYSE,Industrial Services,Engineering & Construction,Industrials,4514071768.0
+PVH,PVH Corp.,NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,4512741298.0
+SNEX,StoneX Group Inc.,NASDAQ,Finance,Investment Banks/Brokers,Financials,4512495310.000001
+AIR,AAR Corp.,NYSE,Electronic Technology,Aerospace & Defense,Technology,4507780719.0
+COLD,"Americold Realty Trust, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,4502840937.0
+MRX,Marex Group Limited,NASDAQ,Technology Services,Internet Software/Services,Communication,4499995329.0
+CNK,"Cinemark Holdings, Inc.",NYSE,Consumer Services,Movies/Entertainment,Communication,4493052370.999999
+CRSP,CRISPR Therapeutics AG,NASDAQ,Health Technology,Biotechnology,Health Care,4484347343.0
+KTB,"Kontoor Brands, Inc.",NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,4480367551.000001
+EXPO,"Exponent, Inc.",NASDAQ,Industrial Services,Engineering & Construction,Industrials,4471832638.0
+FELE,"Franklin Electric Co., Inc.",NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,4466074440.999999
+PLMR,"Palomar Holdings, Inc.",NASDAQ,Finance,Property/Casualty Insurance,Financials,4461989888.0
+UFPI,"UFP Industries, Inc.",NASDAQ,Non-Energy Minerals,Forest Products,Materials,4461531311.0
+CRGY,Crescent Energy Company,NYSE,Energy Minerals,Integrated Oil,Energy,4444244952.0
+SLGN,Silgan Holdings Inc.,NYSE,Process Industries,Containers/Packaging,Materials,4416451800.0
+SKT,Tanger Inc.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,4396280317.0
+RLAY,"Relay Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,4390464907.0
+VKTX,"Viking Therapeutics, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,4389313418.0
+HCC,"Warrior Met Coal, Inc.",NYSE,Energy Minerals,Coal,Energy,4387325122.0
+BDC,Belden Inc,NYSE,Producer Manufacturing,Electrical Products,Industrials,4385849753.0
+APLD,Applied Digital Corporation,NASDAQ,Technology Services,Data Processing Services,Technology,4381589234.0
+PAY,"Paymentus Holdings, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,4379840305.0
+VRDN,"Viridian Therapeutics, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,4377678114.0
+CDNA,"CareDx, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,4373661365.0
+MCY,Mercury General Corporation,NYSE,Finance,Property/Casualty Insurance,Financials,4355207818.0
+PIPR,Piper Sandler Companies,NYSE,Finance,Investment Banks/Brokers,Financials,4351984940.0
+ARX,Accelerant Holdings,NYSE,Finance,Property/Casualty Insurance,Financials,4350691775.999999
+EE,"Excelerate Energy, Inc.",NYSE,Utilities,Gas Distributors,Utilities,4332318629.0
+ROAD,"Construction Partners, Inc.",NASDAQ,Industrial Services,Engineering & Construction,Industrials,4329967404.0
+AVNT,Avient Corporation,NYSE,Process Industries,Chemicals: Major Diversified,Materials,4316641436.0
+BETA,"Beta Technologies, Inc.",NYSE,Electronic Technology,Aerospace & Defense,Technology,4292775815.0
+WING,Wingstop Inc.,NASDAQ,Consumer Services,Restaurants,Consumer Discretionary,4290897442.9999995
+MC,Moelis & Company,NYSE,Finance,Investment Banks/Brokers,Financials,4263988814.9999995
+TFSL,TFS Financial Corporation,NASDAQ,Finance,Savings Banks,Financials,4233789792.0
+MXL,"MaxLinear, Inc",NASDAQ,Electronic Technology,Semiconductors,Technology,4222400493.0
+PLNT,"Planet Fitness, Inc.",NYSE,Consumer Services,Other Consumer Services,Consumer Discretionary,4217988576.0
+PTEN,"Patterson-UTI Energy, Inc.",NASDAQ,Energy Minerals,Oil & Gas Production,Energy,4215342996.0000005
+GNTX,Gentex Corporation,NASDAQ,Producer Manufacturing,Auto Parts: OEM,Industrials,4207140406.0000005
+OPLN,"OPENLANE, Inc.",NYSE,Technology Services,Packaged Software,Technology,4190005148.9999995
+AMLX,"Amylyx Pharmaceuticals, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,4183437274.0
+GLNG,Golar LNG Limited,NASDAQ,Industrial Services,Oil & Gas Pipelines,Energy,4180995015.0
+KRMN,Karman Holdings Inc.,NYSE,Electronic Technology,Aerospace & Defense,Technology,4160232971.000001
+BOOT,"Boot Barn Holdings, Inc.",NYSE,Retail Trade,Apparel/Footwear Retail,Consumer Discretionary,4156722982.0
+ALK,"Alaska Air Group, Inc.",NYSE,Transportation,Airlines,Industrials,4153555215.0
+MGNI,"Magnite, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,4143126204.0000005
+TARS,"Tarsus Pharmaceuticals, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,4125888407.000001
+LION,Lionsgate Studios Corp,NYSE,Consumer Services,Movies/Entertainment,Communication,4119368544.0000005
+PL,Planet Labs PBC,NYSE,Technology Services,Packaged Software,Technology,4115120841.0
+FULT,Fulton Financial Corporation,NASDAQ,Finance,Major Banks,Financials,4101573591.0
+SFBS,"ServisFirst Bancshares, Inc.",NYSE,Finance,Regional Banks,Financials,4094762374.0000005
+ASO,"Academy Sports and Outdoors, Inc.",NASDAQ,Retail Trade,Specialty Stores,Consumer Discretionary,4091301718.0
+XENE,Xenon Pharmaceuticals Inc.,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,4077833888.0
+UCB,"United Community Banks, Inc.",NYSE,Finance,Regional Banks,Financials,4076941072.0
+ABCL,AbCellera Biologics Inc.,NASDAQ,Health Technology,Biotechnology,Health Care,4072925549.0000005
+ENVA,"Enova International, Inc.",NYSE,Finance,Finance/Rental/Leasing,Financials,4055725355.0
+QTWO,"Q2 Holdings, Inc.",NYSE,Technology Services,Information Technology Services,Technology,4052869175.0
+MTH,Meritage Homes Corporation,NYSE,Consumer Durables,Homebuilding,Consumer Discretionary,4047711370.0000005
+OTF,Blue Owl Technology Finance Corp.,NYSE,Finance,Finance/Rental/Leasing,Financials,4041826110.9999995
+STWD,Starwood Property Trust Inc.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,4040455354.0
+MDU,"MDU Resources Group, Inc.",NYSE,Utilities,Gas Distributors,Utilities,4035542452.0000005
+FLG,"Flagstar Bank, N.A.",NYSE,Finance,Major Banks,Financials,4026066708.0
+FFIN,"First Financial Bankshares, Inc.",NASDAQ,Finance,Major Banks,Financials,4022821026.0
+PTRN,Pattern Group Inc. - Series A,NASDAQ,Commercial Services,Advertising/Marketing Services,Industrials,4016407091.0
+GTX,Garrett Motion Inc.,NASDAQ,Producer Manufacturing,Auto Parts: OEM,Industrials,4011480730.0000005
+MSGE,Madison Square Garden Entertainment Corp.,NYSE,Consumer Services,Movies/Entertainment,Communication,4008952453.0
+KRC,Kilroy Realty Corporation,NYSE,Finance,Real Estate Investment Trusts,Real Estate,4005965275.9999995
+APPN,Appian Corporation,NASDAQ,Technology Services,Packaged Software,Technology,4001078418.0
+GLXY,Galaxy Digital Inc.,NASDAQ,Finance,Investment Banks/Brokers,Financials,3996234424.0000005
+STNG,Scorpio Tankers Inc.,NYSE,Transportation,Marine Shipping,Industrials,3985171689.0
+LUMN,"Lumen Technologies, Inc.",NASDAQ,Communications,Major Telecommunications,Communication,3984980140.0000005
+SRAD,Sportradar Group AG,NASDAQ,Technology Services,Packaged Software,Technology,3981141622.0000005
+KFY,Korn Ferry,NYSE,Commercial Services,Personnel Services,Industrials,3974612369.0000005
+ELVN,"Enliven Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,3960889923.9999995
+FA,First Advantage Corporation,NASDAQ,Technology Services,Packaged Software,Technology,3955315994.0
+IRON,"Disc Medicine, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,3951578878.0
+COTY,Coty Inc.,NYSE,Consumer Non-Durables,Household/Personal Care,Consumer Staples,3939603375.9999995
+HTFL,"Heartflow, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,3937362872.0
+AVPT,"AvePoint, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,3934736320.0
+MAT,"Mattel, Inc.",NASDAQ,Consumer Durables,Recreational Products,Consumer Discretionary,3928480065.0
+CVSA,Covista Inc.,NYSE,Consumer Services,Other Consumer Services,Consumer Discretionary,3925116101.0000005
+MRP,"Millrose Properties, Inc.",NYSE,Finance,Real Estate Development,Real Estate,3915851457.000001
+IBOC,International Bancshares Corporation,AMEX,Finance,Regional Banks,Financials,3894216543.0
+MBLY,Mobileye Global Inc.,NASDAQ,Technology Services,Packaged Software,Technology,3893787027.0
+CRC,California Resources Corporation,NYSE,Energy Minerals,Integrated Oil,Energy,3884134308.0000005
+CATY,Cathay General Bancorp,NASDAQ,Finance,Regional Banks,Financials,3880781790.0
+OKLO,Oklo Inc.,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,3858922473.0000005
+THO,"Thor Industries, Inc.",NYSE,Consumer Durables,Recreational Products,Consumer Discretionary,3849191068.0000005
+DIOD,Diodes Incorporated,NASDAQ,Electronic Technology,Semiconductors,Technology,3847051768.0
+MIAX,"Miami International Holdings, Inc.",NYSE,Finance,Investment Banks/Brokers,Financials,3844184742.9999995
+TXCP,"Texas Capital Bancshares, Inc.",AMEX,Finance,Major Banks,Financials,3837410731.0
+KD,"Kyndryl Holdings, Inc.",NYSE,Technology Services,Data Processing Services,Technology,3835954220.0000005
+STVN,Stevanato Group S.p.A.,NYSE,Health Technology,Medical Specialties,Health Care,3822051753.000001
+RHI,Robert Half Inc.,NYSE,Commercial Services,Personnel Services,Industrials,3814630270.0000005
+TDW,Tidewater Inc.,NYSE,Transportation,Marine Shipping,Industrials,3812741833.0
+LGN,Legence Corp.,NASDAQ,Industrial Services,Engineering & Construction,Industrials,3804974939.9999995
+COLM,Columbia Sportswear Company,NASDAQ,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,3804835076.9999995
+VAC,Marriott Vacations Worldwide Corporation,NYSE,Consumer Services,Other Consumer Services,Consumer Discretionary,3802606457.9999995
+JOBY,"Joby Aviation, Inc.",NYSE,Electronic Technology,Aerospace & Defense,Technology,3802242111.0
+SIG,Signet Jewelers Limited,NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,3797362736.0
+VSH,"Vishay Intertechnology, Inc.",NYSE,Electronic Technology,Electronic Production Equipment,Technology,3785535232.9999995
+NP,Neptune Insurance Holdings Inc.,NYSE,Finance,Insurance Brokers/Services,Financials,3784525339.9999995
+AXGN,"Axogen, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,3779162473.0
+ARQT,"Arcutis Biotherapeutics, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,3775947342.9999995
+CORZ,"Core Scientific, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,3773385628.0000005
+ZIM,ZIM Integrated Shipping Services Ltd.,NYSE,Transportation,Marine Shipping,Industrials,3772696497.0
+CAAP,Corporacion America Airports SA,NYSE,Transportation,Other Transportation,Industrials,3771051294.0
+CBT,Cabot Corporation,NYSE,Process Industries,Chemicals: Specialty,Materials,3769625100.9999995
+EXTR,"Extreme Networks, Inc.",NASDAQ,Electronic Technology,Computer Peripherals,Technology,3765178570.0
+LAZ,"Lazard, Inc.",NYSE,Finance,Investment Banks/Brokers,Financials,3758046144.0
+NVST,Envista Holdings Corporation,NYSE,Health Technology,Medical Specialties,Health Care,3756881997.0000005
+WSFS,WSFS Financial Corporation,NASDAQ,Finance,Savings Banks,Financials,3754239558.0
+WK,Workiva Inc.,NYSE,Technology Services,Information Technology Services,Technology,3746588176.0
+MWA,MUELLER WATER PRODUCTS,NYSE,Producer Manufacturing,Industrial Machinery,Industrials,3714009235.0
+PLSE,"Pulse Biosciences, Inc",NASDAQ,Health Technology,Medical Specialties,Health Care,3709807408.0000005
+TDS,"Telephone and Data Systems, Inc.",NYSE,Communications,Wireless Telecommunications,Communication,3708972079.0
+DNLI,Denali Therapeutics Inc.,NASDAQ,Health Technology,Biotechnology,Health Care,3699505711.0
+FIGS,"FIGS, Inc.",NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,3688418818.9999995
+NATL,NCR Atleos Corporation,NYSE,Electronic Technology,Computer Processing Hardware,Technology,3686642480.0
+SLS,"SELLAS Life Sciences Group, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,3685773622.0000005
+HG,"Hamilton Insurance Group, Ltd.",NYSE,Finance,Multi-Line Insurance,Financials,3685537642.0
+CRK,"Comstock Resources, Inc.",NYSE,Energy Minerals,Oil & Gas Production,Energy,3684851332.0
+FLY,Firefly Aerospace Inc.,NASDAQ,Electronic Technology,Aerospace & Defense,Technology,3684162987.0000005
+CELC,Celcuity Inc.,NASDAQ,Health Technology,Medical Specialties,Health Care,3682016954.0
+GEF,Greif Inc.,NYSE,Process Industries,Containers/Packaging,Materials,3674521646.0
+PJT,PJT Partners Inc.,NYSE,Finance,Investment Banks/Brokers,Financials,3674242135.9999995
+SLG,SL Green Realty Corp,NYSE,Finance,Real Estate Investment Trusts,Real Estate,3674120441.9999995
+VIA,"Via Transportation, Inc.",NYSE,Technology Services,Packaged Software,Technology,3672686898.0
+FIZZ,National Beverage Corp.,NASDAQ,Consumer Non-Durables,Beverages: Non-Alcoholic,Consumer Staples,3667847602.0
+OGN,Organon & Co.,NYSE,Health Technology,Pharmaceuticals: Major,Health Care,3660944743.0
+RGTI,"Rigetti Computing, Inc.",NASDAQ,Electronic Technology,Computer Processing Hardware,Technology,3659208804.0
+INTA,"Intapp, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,3655503959.9999995
+IRT,"Independence Realty Trust, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,3653769849.0
+HNI,HNI Corporation,NYSE,Producer Manufacturing,Office Equipment/Supplies,Industrials,3635348095.0000005
+CNR,"Core Natural Resources, Inc.",NYSE,Energy Minerals,Coal,Energy,3620086772.0
+MANU,Manchester,NYSE,Consumer Services,Movies/Entertainment,Communication,3617600114.0
+QBTS,D-Wave Quantum Inc.,NASDAQ,Electronic Technology,Computer Processing Hardware,Technology,3614399197.0000005
+OLED,Universal Display Corporation,NASDAQ,Electronic Technology,Electronic Production Equipment,Technology,3614060879.0000005
+CVBF,CVB Financial Corporation,NASDAQ,Finance,Regional Banks,Financials,3602246788.0
+BRC,Brady Corporation,NYSE,Producer Manufacturing,Miscellaneous Manufacturing,Industrials,3592479587.0
+BBWI,"Bath & Body Works, Inc.",NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,3576671792.0
+HP,"Helmerich & Payne, Inc.",NYSE,Industrial Services,Contract Drilling,Energy,3562833710.0
+AAOI,"Applied Optoelectronics, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,3562751415.0000005
+CURB,Curbline Properties Corp.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,3562585656.0
+HAYW,"Hayward Holdings, Inc.",NYSE,Consumer Durables,Recreational Products,Consumer Discretionary,3557219310.0
+ACHC,"Acadia Healthcare Company, Inc.",NASDAQ,Health Services,Medical/Nursing Services,Health Care,3556905405.9999995
+DHT,"DHT Holdings, Inc.",NYSE,Transportation,Marine Shipping,Industrials,3547182769.9999995
+PII,Polaris Inc.,NYSE,Consumer Durables,Recreational Products,Consumer Discretionary,3545918609.0
+PRIM,Primoris Services Corporation,NYSE,Industrial Services,Engineering & Construction,Industrials,3535181790.0
+UNF,Unifirst Corporation,NYSE,Consumer Services,Other Consumer Services,Consumer Discretionary,3529040122.0
+COCO,"The Vita Coco Company, Inc.",NASDAQ,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,3528258447.0
+LBTYA,Liberty Global Ltd.,NASDAQ,Communications,Major Telecommunications,Communication,3520147378.9999995
+BNL,"Broadstone Net Lease, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,3517149498.0000005
+LRN,"Stride, Inc.",NYSE,Consumer Services,Other Consumer Services,Consumer Discretionary,3514443045.0
+AEO,"American Eagle Outfitters, Inc.",NYSE,Retail Trade,Apparel/Footwear Retail,Consumer Discretionary,3510661469.9999995
+POST,"Post Holdings, Inc.",NYSE,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,3507136052.0
+CVI,CVR Energy Inc.,NYSE,Energy Minerals,Oil Refining/Marketing,Energy,3505717294.0000005
+DLO,DLocal Limited,NASDAQ,Technology Services,Packaged Software,Technology,3504959895.0
+WBI,WaterBridge Infrastructure LLC,NYSE,Industrial Services,Oilfield Services/Equipment,Energy,3496057835.0000005
+GRDN,"Guardian Pharmacy Services, Inc.",NYSE,Retail Trade,Drugstore Chains,Health Care,3490800898.0
+SMG,Scotts Miracle-Gro Company (The),NYSE,Process Industries,Chemicals: Agricultural,Materials,3489950995.0
+HIMS,"Hims & Hers Health, Inc.",NYSE,Health Services,Medical/Nursing Services,Health Care,3485712555.0
+DYN,"Dyne Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,3479775844.0
+PK,Park Hotels & Resorts Inc.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,3477833148.0000005
+SGRY,"Surgery Partners, Inc.",NASDAQ,Health Services,Hospital/Nursing Management,Health Care,3463117108.9999995
+XERS,"Xeris Biopharma Holdings, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,3460338618.0
+FBP,First BanCorp. New,NYSE,Finance,Regional Banks,Financials,3454992449.0
+OII,"Oceaneering International, Inc.",NYSE,Producer Manufacturing,Industrial Machinery,Industrials,3443212931.0
+HOG,"Harley-Davidson, Inc.",NYSE,Consumer Durables,Motor Vehicles,Consumer Discretionary,3439799762.0
+RNST,Renasant Corporation,NYSE,Finance,Regional Banks,Financials,3432744500.0
+SUNC,SunocoCorp LLC,AMEX,Distribution Services,Wholesale Distributors,Industrials,3426924002.0
+DK,"Delek US Holdings, Inc.",NYSE,Energy Minerals,Oil Refining/Marketing,Energy,3417425898.0
+TMDX,"TransMedics Group, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,3416772157.0
+PRVA,"Privia Health Group, Inc.",NASDAQ,Finance,Life/Health Insurance,Financials,3415246271.0
+IRTC,"iRhythm Holdings, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,3395432644.0000005
+WSC,WillScot Holdings Corporation,NASDAQ,Finance,Finance/Rental/Leasing,Financials,3372074874.0
+ATRC,"AtriCure, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,3361888711.9999995
+ALRM,"Alarm.com Holdings, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,3356432207.0
+MMS,"Maximus, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,3352377658.0000005
+WSBC,"WesBanco, Inc.",NASDAQ,Finance,Regional Banks,Financials,3351800307.9999995
+GPK,Graphic Packaging Holding Company,NYSE,Process Industries,Containers/Packaging,Materials,3348778327.9999995
+FRSH,Freshworks Inc.,NASDAQ,Technology Services,Packaged Software,Technology,3342057608.0
+PARR,"Par Pacific Holdings, Inc. Common Stock",NYSE,Energy Minerals,Oil Refining/Marketing,Energy,3337629562.0
+AVA,Avista Corporation,NYSE,Utilities,Electric Utilities,Utilities,3323457350.0
+ASH,Ashland Inc.,NYSE,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,3320231940.0000005
+HGV,Hilton Grand Vacations Inc.,NYSE,Finance,Real Estate Development,Real Estate,3317244148.0
+IOVA,"Iovance Biotherapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,3312610812.9999995
+TDC,Teradata Corporation,NYSE,Technology Services,Packaged Software,Technology,3293141943.0000005
+CXT,"Crane NXT, Co.",NYSE,Producer Manufacturing,Industrial Machinery,Industrials,3291153995.0000005
+REZI,"Resideo Technologies, Inc.",NYSE,Distribution Services,Electronics Distributors,Technology,3288344951.0
+OSW,OneSpaWorld Holdings Limited,NASDAQ,Consumer Services,Other Consumer Services,Consumer Discretionary,3287445068.0
+FOUR,"Shift4 Payments, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,3277298761.0
+CWK,Cushman & Wakefield Ltd.,NYSE,Finance,Real Estate Development,Real Estate,3274839085.0
+SBLK,Star Bulk Carriers Corp.,NASDAQ,Transportation,Marine Shipping,Industrials,3274373540.9999995
+LIF,"Life360, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,3262854716.0
+ACLS,"Axcelis Technologies, Inc.",NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,3261938029.0
+ABM,ABM Industries Incorporated,NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,3260729899.0
+PPLI,People Incorporated,NASDAQ,Technology Services,Internet Software/Services,Communication,3251641993.0
+BFH,"Bread Financial Holdings, Inc.",NYSE,Finance,Finance/Rental/Leasing,Financials,3241890182.0
+HIW,"Highwoods Properties, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,3231135908.0
+PFSI,"PennyMac Financial Services, Inc.",NYSE,Finance,Finance/Rental/Leasing,Financials,3222964863.0
+MZTI,The Marzetti Company,NASDAQ,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,3217280227.0
+VCEL,Vericel Corporation,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,3216916741.0
+CECO,CECO Environmental Corp.,AMEX,Producer Manufacturing,Industrial Machinery,Industrials,3203977879.0
+GBDC,"Golub Capital BDC, Inc.",NASDAQ,Finance,Financial Conglomerates,Financials,3201729527.0000005
+AAMI,Acadian Asset Management Inc.,NYSE,Finance,Investment Managers,Financials,3200903012.0
+FSLY,"Fastly, Inc.",NASDAQ,Technology Services,Information Technology Services,Technology,3199820001.0000005
+WT,"WisdomTree, Inc.",NYSE,Finance,Investment Managers,Financials,3197230481.0000005
+CIFR,Cipher Digital Inc.,NASDAQ,Technology Services,Data Processing Services,Technology,3194555786.0
+KLIC,"Kulicke and Soffa Industries, Inc.",NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,3193586104.0
+FIBK,"First Interstate BancSystem, Inc.",NASDAQ,Finance,Regional Banks,Financials,3193119941.9999995
+CALY,Callaway Golf Company,NYSE,Consumer Durables,Recreational Products,Consumer Discretionary,3191707618.0
+CWT,Watermark Utilities,NYSE,Utilities,Water Utilities,Utilities,3191634035.0
+SHAK,"Shake Shack, Inc.",NYSE,Consumer Services,Restaurants,Consumer Discretionary,3182267988.0
+FRPT,"Freshpet, Inc.",NASDAQ,Consumer Non-Durables,Food: Specialty/Candy,Consumer Staples,3181166171.0
+CALM,"Cal-Maine Foods, Inc.",NASDAQ,Process Industries,Agricultural Commodities/Milling,Materials,3176321700.9999995
+ACHR,Archer Aviation Inc.,NYSE,Electronic Technology,Aerospace & Defense,Technology,3169980266.9999995
+TOWN,Towne Bank,NASDAQ,Finance,Regional Banks,Financials,3155808379.9999995
+TNK,Teekay Tankers Ltd.,NYSE,Transportation,Marine Shipping,Industrials,3137545169.9999995
+AGO,Assured Guaranty Ltd.,NYSE,Finance,Specialty Insurance,Financials,3118190689.0
+FFBC,First Financial Bancorp.,NASDAQ,Finance,Regional Banks,Financials,3115584236.0
+MCHB,Mechanics Bancorp,NASDAQ,Finance,Regional Banks,Financials,3102163837.0
+SPNT,SiriusPoint Ltd.,NYSE,Finance,Property/Casualty Insurance,Financials,3100114070.0
+MGRC,McGrath RentCorp,NASDAQ,Finance,Finance/Rental/Leasing,Financials,3095977382.0
+ACAD,ACADIA Pharmaceuticals Inc.,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,3088453736.0
+DRH,Diamondrock Hospitality Company,NASDAQ,Finance,Real Estate Investment Trusts,Real Estate,3086204811.0
+NHI,"National Health Investors, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,3082170849.0
+ECO,Okeanis Eco Tankers Corp.,NYSE,Transportation,Marine Shipping,Industrials,3076337775.9999995
+UNFI,"United Natural Foods, Inc.",NYSE,Distribution Services,Food Distributors,Consumer Staples,3049499085.9999995
+SKYW,"SkyWest, Inc.",NASDAQ,Transportation,Airlines,Industrials,3048057303.0
+LMND,"Lemonade, Inc.",NYSE,Finance,Multi-Line Insurance,Financials,3047498619.0
+XNCR,"Xencor, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,3043609853.0
+CENX,Century Aluminum Company,NASDAQ,Non-Energy Minerals,Aluminum,Materials,3043053827.9999995
+KNF,Knife Riv Holding Co.,NYSE,Non-Energy Minerals,Construction Materials,Materials,3036842976.0
+TNET,"TriNet Group, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,3034463741.9999995
+NAMS,NewAmsterdam Pharma Company N.V.,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,3034228916.0
+VERX,"Vertex, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,3019809984.0
+UEC,Uranium Energy Corp.,AMEX,Non-Energy Minerals,Other Metals/Minerals,Materials,3013154669.0000005
+MBX,"MBX Biosciences, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,3012645522.0
+HTGC,"Hercules Capital, Inc.",NYSE,Finance,Finance/Rental/Leasing,Financials,3002452983.0
+WRBY,Warby Parker Inc.,NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,2990986258.0
+CLBT,Cellebrite DI Ltd.,NASDAQ,Technology Services,Packaged Software,Technology,2975878241.0
+RSI,"Rush Street Interactive, Inc.",NYSE,Consumer Services,Casinos/Gaming,Consumer Discretionary,2972484026.0000005
+FLYW,Flywire Corporation - Voting,NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,2970438021.0
+KSS,Kohl's Corporation,NYSE,Retail Trade,Department Stores,Consumer Discretionary,2969424757.0000005
+SFNC,Simmons First National Corporation,NASDAQ,Finance,Major Banks,Financials,2969311708.0
+APAM,Artisan Partners Asset Management Inc.,NYSE,Finance,Investment Managers,Financials,2948652115.0
+AMC,"AMC Entertainment Holdings, Inc.",NYSE,Consumer Services,Movies/Entertainment,Communication,2936669147.0000005
+SLM,SLM Corporation,NASDAQ,Finance,Finance/Rental/Leasing,Financials,2934279591.0
+ARLP,"Alliance Resource Partners, L.P.",NASDAQ,Energy Minerals,Coal,Energy,2929560894.0000005
+HURN,Huron Consulting Group Inc.,NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,2928749386.0
+MNDY,monday.com Ltd.,NASDAQ,Technology Services,Packaged Software,Technology,2921141386.9999995
+HTO,H2O America,NASDAQ,Utilities,Water Utilities,Utilities,2915084913.0
+ACMR,"ACM Research, Inc.",NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,2913864244.0
+SBCF,Seacoast Banking Corporation of Florida,NASDAQ,Finance,Regional Banks,Financials,2912794003.0
+CARG,"CarGurus, Inc.",NASDAQ,Technology Services,Internet Software/Services,Communication,2907358361.0
+DAVE,Dave Inc.,NASDAQ,Finance,Major Banks,Financials,2906200968.9999995
+ENPH,"Enphase Energy, Inc.",NASDAQ,Producer Manufacturing,Electrical Products,Industrials,2895036450.9999995
+IPGP,IPG Photonics Corporation,NASDAQ,Electronic Technology,Semiconductors,Technology,2883539675.9999995
+CLBK,"Columbia Financial, Inc.",NASDAQ,Finance,Savings Banks,Financials,2878772440.9999995
+RCUS,"Arcus Biosciences, Inc.",NYSE,Health Technology,Biotechnology,Health Care,2878372377.9999995
+ADMA,ADMA Biologics Inc,NASDAQ,Health Technology,Biotechnology,Health Care,2877451438.0
+LOPE,"Grand Canyon Education, Inc.",NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,2877331249.0
+SLDE,"Slide Insurance Holdings, Inc.",NASDAQ,Finance,Property/Casualty Insurance,Financials,2874936942.0
+BEAM,Beam Therapeutics Inc.,NASDAQ,Health Technology,Biotechnology,Health Care,2874074071.0000005
+IHS,IHS Holding Limited,NYSE,Industrial Services,Engineering & Construction,Industrials,2855595609.0
+STGW,Stagwell Inc.,NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,2841774169.0
+SPSC,"SPS Commerce, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,2839172571.0
+CLMT,"Calumet, Inc",NASDAQ,Energy Minerals,Oil Refining/Marketing,Energy,2837457339.0
+FG,"F&G Annuities & Life, Inc.",NYSE,Finance,Multi-Line Insurance,Financials,2836251652.0
+AKR,Acadia Realty Trust,NYSE,Finance,Real Estate Investment Trusts,Real Estate,2830524198.0
+KBH,KB Home,NYSE,Consumer Durables,Homebuilding,Consumer Discretionary,2829112953.0
+IDYA,"IDEAYA Biosciences, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,2828316467.0
+NMIH,NMI Holdings Inc,NASDAQ,Finance,Property/Casualty Insurance,Financials,2827252480.9999995
+AB,AllianceBernstein Holding L.P.,NYSE,Finance,Investment Managers,Financials,2825365113.0
+USAR,"USA Rare Earth, Inc.",NASDAQ,Producer Manufacturing,Metal Fabrication,Industrials,2818652883.0000005
+CSTM,Constellium SE,NYSE,Non-Energy Minerals,Aluminum,Materials,2811815011.0000005
+AVAH,Aveanna Healthcare Holdings Inc.,NASDAQ,Health Services,Medical/Nursing Services,Health Care,2810931420.0
+SKWD,"Skyward Specialty Insurance Group, Inc.",NASDAQ,Finance,Multi-Line Insurance,Financials,2802488522.0
+KN,Knowles Corporation,NYSE,Electronic Technology,Electronic Components,Technology,2801722962.0
+GNW,Genworth Financial Inc,NYSE,Finance,Multi-Line Insurance,Financials,2794181345.0
+CXW,"CoreCivic, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,2793022998.0
+PGNY,"Progyny, Inc.",NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,2792706955.0000005
+BKU,"BankUnited, Inc.",NYSE,Finance,Major Banks,Financials,2787099250.0000005
+ATRO,Astronics Corporation,NASDAQ,Electronic Technology,Aerospace & Defense,Technology,2776120673.9999995
+IMAX,Imax Corporation,NYSE,Consumer Durables,Electronics/Appliances,Consumer Discretionary,2768977644.0000005
+AD,"Array Digital Infrastructure, Inc.",NYSE,Communications,Wireless Telecommunications,Communication,2763866766.0
+NWL,Newell Brands Inc.,NASDAQ,Producer Manufacturing,Industrial Machinery,Industrials,2756219911.0000005
+PATK,"Patrick Industries, Inc.",NASDAQ,Consumer Durables,Home Furnishings,Consumer Discretionary,2755747084.0000005
+NG,NovaGold Corp Voting,NYSE,Non-Energy Minerals,Precious Metals,Materials,2752083511.0
+FHB,"First Hawaiian, Inc.",NASDAQ,Finance,Regional Banks,Financials,2748781731.0
+WIX,Wix.com Ltd.,NASDAQ,Technology Services,Packaged Software,Technology,2733011693.0
+AMBP,Ardagh Metal Packaging S.A.,NYSE,Process Industries,Containers/Packaging,Materials,2731517888.0
+BOBS,"Bob's Discount Furniture, Inc.",NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,2726604905.9999995
+GCMG,GCM Grosvenor Inc.,NASDAQ,Finance,Investment Managers,Financials,2715069221.0
+PFS,"Provident Financial Services, Inc",NYSE,Finance,Savings Banks,Financials,2712719676.0
+FUL,H. B. Fuller Company,NYSE,Process Industries,Industrial Specialties,Materials,2702759906.0
+GRND,Grindr Inc.,NYSE,Technology Services,Internet Software/Services,Communication,2700427293.0000005
+YETI,"YETI Holdings, Inc.",NYSE,Producer Manufacturing,Miscellaneous Manufacturing,Industrials,2692513054.9999995
+LIND,Lindblad Expeditions Holdings Inc.,NASDAQ,Consumer Services,Hotels/Resorts/Cruise lines,Consumer Discretionary,2654688873.0
+PTON,"Peloton Interactive, Inc.",NASDAQ,Consumer Services,Other Consumer Services,Consumer Discretionary,2643892917.0
+PENG,"Penguin Solutions, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,2638574183.0
+BLSH,Bullish,NYSE,Technology Services,Packaged Software,Technology,2630288505.9999995
+UE,Urban Edge Properties,NYSE,Finance,Real Estate Investment Trusts,Real Estate,2629990749.0
+NTCT,"NetScout Systems, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,2615287213.9999995
+AAP,Advance Auto Parts Inc.,NYSE,Retail Trade,Specialty Stores,Consumer Discretionary,2595992038.0
+DX,"Dynex Capital, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,2583289652.0
+EEFT,"Euronet Worldwide, Inc.",NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,2575316021.9999995
+ONDS,Ondas Inc,NASDAQ,Electronic Technology,Telecommunications Equipment,Technology,2566860297.0
+PHIN,PHINIA Inc.,NYSE,Producer Manufacturing,Auto Parts: OEM,Industrials,2563206122.0
+GCT,GigaCloud Technology Inc,NASDAQ,Distribution Services,Wholesale Distributors,Industrials,2554598839.0
+KYIV,Kyivstar Group Ltd.,NASDAQ,Finance,Financial Conglomerates,Financials,2551264058.0000005
+LCII,LCI Industries,NYSE,Producer Manufacturing,Miscellaneous Manufacturing,Industrials,2547419153.0
+FCPT,"Four Corners Property Trust, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,2545251176.0000005
+ATEN,"A10 Networks, Inc.",NYSE,Technology Services,Information Technology Services,Technology,2536934267.9999995
+VERA,"Vera Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,2533349132.0
+SHOO,"Steven Madden, Ltd.",NASDAQ,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,2532394048.9999995
+VVX,"V2X, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,2530391508.0
+SDRL,Seadrill Limited,NYSE,Industrial Services,Contract Drilling,Energy,2529414046.0
+RNW,ReNew Energy Global plc,NASDAQ,Utilities,Alternative Power Generation,Utilities,2528954710.9999995
+ALGT,Allegiant Travel Company,NASDAQ,Transportation,Airlines,Industrials,2528124240.0000005
+REPL,"Replimune Group, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,2523586925.0
+DNOW,DNOW Inc.,NYSE,Distribution Services,Wholesale Distributors,Industrials,2520221081.0
+BHF,"Brighthouse Financial, Inc.",NASDAQ,Finance,Life/Health Insurance,Financials,2517886358.0
+PENN,"PENN Entertainment, Inc.",NASDAQ,Consumer Services,Casinos/Gaming,Consumer Discretionary,2496273517.0000005
+AMPL,"Amplitude, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,2490035200.0
+BOH,Bank of Hawaii Corporation,NYSE,Finance,Regional Banks,Financials,2488583149.0
+BANC,"Banc of California, Inc.",NYSE,Finance,Regional Banks,Financials,2487742949.9999995
+TGLS,Tecnoglass Holdings Inc.,NYSE,Producer Manufacturing,Building Products,Industrials,2481307461.0
+PRCH,"Porch Group, Inc.",NASDAQ,Finance,Property/Casualty Insurance,Financials,2481001854.0
+PBH,Prestige Consumer Healthcare Inc.,NYSE,Health Technology,Pharmaceuticals: Major,Health Care,2477920653.0
+MH,"McGraw Hill, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,2477656105.0
+PEB,Pebblebrook Hotel Trust,NYSE,Finance,Real Estate Investment Trusts,Real Estate,2468439134.0
+PAYO,Payoneer Global Inc.,NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,2458025829.0
+DXC,DXC Technology Company,NYSE,Technology Services,Data Processing Services,Technology,2450217836.0
+IVT,InvenTrust Properties Corp.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,2449302528.0000005
+TRMK,Trustmark Corporation,NASDAQ,Finance,Regional Banks,Financials,2446811166.0
+LIFE,Ethos Technologies Inc.,NASDAQ,Technology Services,Packaged Software,Technology,2438069873.0
+SMA,"SmartStop Self Storage REIT, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,2434907959.0
+LTC,"LTC Properties, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,2434223104.0
+VCYT,"Veracyte, Inc.",NASDAQ,Health Technology,Medical Specialties,Health Care,2433775674.9999995
+LUNR,"Intuitive Machines, Inc.",NASDAQ,Electronic Technology,Aerospace & Defense,Technology,2433559663.0
+BBT,Beacon Financial Corporation,NYSE,Finance,Regional Banks,Financials,2428292912.0
+FBK,FB Financial Corporation,NYSE,Finance,Major Banks,Financials,2426212482.0
+NTST,NetSTREIT Corp.,NYSE,Finance,Real Estate Investment Trusts,Real Estate,2422591152.0
+VECO,Veeco Instruments Inc.,NASDAQ,Electronic Technology,Electronic Production Equipment,Technology,2420538777.0
+NEOG,Neogen Corporation,NASDAQ,Health Technology,Medical Specialties,Health Care,2416647689.0
+AXTI,AXT Inc,NASDAQ,Electronic Technology,Electronic Production Equipment,Technology,2412010335.0
+TRN,"Trinity Industries, Inc.",NYSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,Industrials,2410476869.0
+PHVS,Pharvaris N.V.,NASDAQ,Health Technology,Biotechnology,Health Care,2406925658.9999995
+POWI,"Power Integrations, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,2400692306.0
+CUBI,"Customers Bancorp, Inc",NYSE,Finance,Regional Banks,Financials,2395705817.9999995
+STOK,"Stoke Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,2393215535.0
+TALO,"Talos Energy, Inc.",NYSE,Energy Minerals,Oil & Gas Production,Energy,2392374975.0
+WLY,"John Wiley & Sons, Inc.",NYSE,Consumer Services,Publishing: Books/Magazines,Consumer Discretionary,2389641018.0
+MD,"Pediatrix Medical Group, Inc.",NYSE,Health Services,Medical/Nursing Services,Health Care,2389053862.0
+CTOS,"Custom Truck One Source, Inc.",NYSE,Distribution Services,Wholesale Distributors,Industrials,2385320068.0
+SHO,"Sunstone Hotel Investors, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,2367871501.0
+CLDX,"Celldex Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,2358707953.0
+NOG,"Northern Oil and Gas, Inc.",NYSE,Energy Minerals,Oil & Gas Production,Energy,2353035915.0
+BFAM,Bright Horizons Family Solutions Inc.,NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,2352455241.0
+VC,Visteon Corporation,NASDAQ,Producer Manufacturing,Auto Parts: OEM,Industrials,2342559288.9999995
+ARDT,"Ardent Health, Inc.",NYSE,Health Services,Hospital/Nursing Management,Health Care,2342362854.9999995
+SEPN,"Septerna, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,2336568693.0
+TIC,"TIC Solutions, Inc.",NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,2332858336.0
+IMNM,"Immunome, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,2328398387.0
+LASR,"nLIGHT, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,2323540692.0
+PRGO,Perrigo Company plc,NYSE,Health Technology,Pharmaceuticals: Major,Health Care,2313827347.9999995
+BLKB,"Blackbaud, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,2304267705.0000005
+OUST,"Ouster, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,2298680851.0
+LBRT,Liberty Energy Inc.,NYSE,Industrial Services,Oilfield Services/Equipment,Energy,2296103251.0000005
+NEO,"NeoGenomics, Inc.",NASDAQ,Health Services,Medical/Nursing Services,Health Care,2294075161.0000005
+FRME,First Merchants Corporation,NASDAQ,Finance,Major Banks,Financials,2290843816.0
+WTTR,"Select Water Solutions, Inc.",NYSE,Energy Minerals,Oil & Gas Production,Energy,2286575404.0
+BKD,Brookdale Senior Living Inc.,NYSE,Health Services,Hospital/Nursing Management,Health Care,2280681798.0
+ATEX,Anterix Inc.,NASDAQ,Communications,Wireless Telecommunications,Communication,2263430308.0
+DGII,Digi International Inc.,NASDAQ,Electronic Technology,Telecommunications Equipment,Technology,2255557752.0
+BCC,"Boise Cascade, L.L.C.",NYSE,Distribution Services,Wholesale Distributors,Industrials,2235382686.0
+XXI,"Twenty One Capital, Inc.",NYSE,Finance,Regional Banks,Financials,2228138767.0
+PPTA,Perpetua Resources Corp.,NASDAQ,Non-Energy Minerals,Precious Metals,Materials,2219234965.0
+CTRI,"Centuri Holdings, Inc.",NYSE,Utilities,Gas Distributors,Utilities,2205132188.0
+NWN,Northwest Natural Holding Company,NYSE,Utilities,Gas Distributors,Utilities,2196236624.0
+VSTS,Vestis Corporation,NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,2186096122.0
+NVTS,Navitas Semiconductor Corporation,NASDAQ,Electronic Technology,Semiconductors,Technology,2180316022.0
+BHVN,Biohaven Ltd.,NYSE,Health Technology,Pharmaceuticals: Major,Health Care,2178267574.0
+SONO,"Sonos, Inc.",NASDAQ,Consumer Durables,Electronics/Appliances,Consumer Discretionary,2175172731.0
+CLOV,"Clover Health Investments, Corp.",NASDAQ,Finance,Life/Health Insurance,Financials,2173817759.0
+TRVI,"Trevi Therapeutics, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,2171179634.0
+PLGO,Pelagos Insurance Capital Limited,NYSE,Finance,Multi-Line Insurance,Financials,2166126179.0
+PAGS,PagSeguro Digital Ltd.,NYSE,Commercial Services,Miscellaneous Commercial Services,Industrials,2159435888.9999995
+BUSE,First Busey Corporation,NASDAQ,Finance,Regional Banks,Financials,2148476352.0000005
+MAN,ManpowerGroup,NYSE,Commercial Services,Personnel Services,Industrials,2144371836.0
+BHE,"Benchmark Electronics, Inc.",NYSE,Electronic Technology,Electronic Production Equipment,Technology,2141628531.0
+HRMY,"Harmony Biosciences Holdings, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,2135762646.0000002
+FTRE,Fortrea Holdings Inc.,NASDAQ,Commercial Services,Miscellaneous Commercial Services,Industrials,2129754971.0
+ANDG,Andersen Group Inc.,NYSE,Consumer Services,Other Consumer Services,Consumer Discretionary,2116203429.0
+ASAN,"Asana, Inc.",NYSE,Technology Services,Packaged Software,Technology,2115494501.0
+BKE,"Buckle, Inc. (The)",NYSE,Retail Trade,Apparel/Footwear Retail,Consumer Discretionary,2103764152.0000002
+CALX,"Calix, Inc",NYSE,Electronic Technology,Telecommunications Equipment,Technology,2101276237.0
+ESTA,Establishment Labs Holdings Inc.,NASDAQ,Health Technology,Medical Specialties,Health Care,2101063446.0000002
+COHU,"Cohu, Inc.",NASDAQ,Electronic Technology,Semiconductors,Technology,2098957876.9999995
+BULL,Webull Corporation,NASDAQ,Finance,Investment Banks/Brokers,Financials,2097805500.9999995
+ALM,Almonty Industries Inc.,NASDAQ,Non-Energy Minerals,Other Metals/Minerals,Materials,2094520957.9999998
+ETON,"Eton Pharmaceuticals, Inc.",NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,2081254309.9999998
+INFQ,"Infleqtion, Inc.",NYSE,Electronic Technology,Computer Processing Hardware,Technology,2079209218.9999998
+AZTA,"Azenta, Inc.",NASDAQ,Health Services,Medical/Nursing Services,Health Care,2075266425.0
+NCNO,"nCino, Inc.",NASDAQ,Technology Services,Packaged Software,Technology,2071908874.0000005
+XHR,"Xenia Hotels & Resorts, Inc.",NYSE,Finance,Real Estate Investment Trusts,Real Estate,2069996572.0
+WWW,"Wolverine World Wide, Inc.",NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,2066125521.0000002
+WU,Western Union Company (The),NYSE,Finance,Regional Banks,Financials,2056447275.9999998
+PURR,Hyperliquid Strategies Inc,NASDAQ,Finance,Financial Conglomerates,Financials,2055404783.0
+GLOB,Globant S.A.,NYSE,Technology Services,Information Technology Services,Technology,2047574371.0
+ZYME,Zymeworks Inc.,NASDAQ,Health Technology,Pharmaceuticals: Major,Health Care,2046009056.0000005
+WS,"Worthington Steel, Inc.",NYSE,Non-Energy Minerals,Steel,Materials,2041006759.0000002
+PBI,Pitney Bowes Inc.,NYSE,Technology Services,Packaged Software,Technology,2040096006.0
+NWBI,"Northwest Bancshares, Inc.",NASDAQ,Finance,Savings Banks,Financials,2036014503.0
+RLJ,RLJ Lodging Trust,NYSE,Finance,Real Estate Investment Trusts,Real Estate,2034787820.0
+TTAM,Titan America SA,NYSE,Non-Energy Minerals,Construction Materials,Materials,2026143531.0
+UA,"Under Armour, Inc.",NYSE,Consumer Non-Durables,Apparel/Footwear,Consumer Discretionary,2022453190.0
+NESR,National Energy Services Reunited Corp,NASDAQ,Industrial Services,Oilfield Services/Equipment,Energy,2009783995.9999998
+RXRX,"Recursion Pharmaceuticals, Inc.",NASDAQ,Health Technology,Biotechnology,Health Care,2001010878.0
+DAN,Dana Incorporated,NYSE,Producer Manufacturing,Auto Parts: OEM,Industrials,2000279114.0
